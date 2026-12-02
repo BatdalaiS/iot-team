@@ -25,7 +25,7 @@ permalink: /research/wildfire/
 
 ### Систем хэрхэн ажилладаг вэ
 
-![Системийн бүтэц]({{ '/assets/img/wildfire-diagram-mn.svg' | relative_url }})
+<video class="explainer" src="{{ '/assets/img/wildfire-explainer-mn.mp4' | relative_url }}" poster="{{ '/assets/img/wildfire-explainer-mn.jpg' | relative_url }}" controls muted playsinline preload="metadata"></video>
 
 1. **Sensor Node (мэдрэгч зангилаа).** Тал хээрт ойролцоогоор 1 км зайтай байрлах зангилаа утаа, температур, чийгшил, даралтыг хэмжинэ. RAK3172-T радио модуль, Bosch BME688 мэдрэгч, Li-SOCl₂ батарейтай бөгөөд тооцоот насжилт 10+ жил. −40 °C-д ажиллах, IP67, хулгай болон малаас хамгаалах чулуу хэлбэрийн хайрцагтай.
 2. **Сүлжээ.** Лицензгүй EU868 давтамжийн LoRaWAN. Гарцууд ChirpStack Gateway Mesh-ээр хоорондоо холбогдож, Border Gateway нь Starlink (үндсэн) болон 4G (нөөц) сувгаар сервертэй холбогдоно. Relay Gateway нь нарны хавтан, LTO батарейгаар тэжээгдэнэ.

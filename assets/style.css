@@ -76,3 +76,4 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 .card{transition:transform .2s,box-shadow .2s}
 .card:hover{transform:translateY(-3px);box-shadow:0 8px 24px rgb(0 0 0/.08)}
 @media(prefers-reduced-motion:reduce){.flow path,.flame,.smoke{animation:none}.js .reveal{opacity:1;transform:none;transition:none}.card:hover{transform:none}}
+.explainer{display:block;width:100%;aspect-ratio:16/9;border-radius:10px;background:#000;margin:1em 0}

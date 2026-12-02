@@ -25,7 +25,7 @@ In wind, the burned area grows with the square of time. Under typical spring con
 
 ### How the system works
 
-![System architecture]({{ '/assets/img/wildfire-diagram-en.svg' | relative_url }})
+<video class="explainer" src="{{ '/assets/img/wildfire-explainer-en.mp4' | relative_url }}" poster="{{ '/assets/img/wildfire-explainer-en.jpg' | relative_url }}" controls muted playsinline preload="metadata"></video>
 
 1. **Sensor Nodes.** Nodes spaced about 1 km apart on the steppe measure smoke, temperature, humidity and pressure. Each uses a RAK3172-T radio module, a Bosch BME688 sensor and a Li-SOCl₂ battery with an estimated life of 10+ years. They run at −40 °C in an IP67 stone-shaped enclosure that deters theft and livestock.
 2. **Network.** LoRaWAN on the licence-free EU868 band. Gateways link through ChirpStack Gateway Mesh, and a Border Gateway reaches the server over Starlink (primary) and 4G (backup). Relay Gateways run on solar panels and LTO batteries.
