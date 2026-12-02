@@ -5,7 +5,8 @@ nav:
   publications: {mn: Бүтээл, en: Publications}
   news: {mn: Мэдээ, en: News}
   contact: {mn: Холбоо барих, en: Contact}
-brand: {mn: "MoNIoTR · IoT судалгааны баг", en: "MoNIoTR · IoT Research Team"}
+brand: {mn: "MonIoTR · IoT судалгааны баг", en: "MonIoTR · IoT Research Team"}
+tagline: {mn: Connected Research Lab, en: Connected Research Lab}
 unit: {mn: "Мэдээлэл, Холбооны Технологийн Сургууль · ШУТИС", en: "School of Information and Communication Technology · MUST"}
 title: {mn: Монголын нөхцөлд ажиллах IoT систем, en: IoT systems built for Mongolian conditions}
 lead: {mn: "Бид тал хээр, төмөр зам, хүйтэн уур амьсгалд ажиллах бага чадлын мэдрэгчийн сүлжээ, энерги хураагч төхөөрөмж, оптик холбоог судалж, бүтээж, туршдаг.", en: "We design, build and field-test low-power sensor networks, energy-harvesting devices and optical links that work on the steppe, on the railway and in deep cold."}
@@ -38,4 +39,4 @@ students: {mn: Оюутнуудад, en: For students}
 students_t: {mn: "LoRaWAN, embedded систем, оптик холбооны чиглэлээр бакалавр, магистрын судалгаа хийх оюутнуудыг урьж байна. Сонирхсон чиглэлээ бичээд и-мэйл илгээнэ үү.", en: "We welcome bachelor and master students interested in LoRaWAN, embedded systems or optical communication. Email us with the topic you would like to work on."}
 partners: {mn: Түншүүдэд, en: For partners}
 partners_t: {mn: "Төмөр зам, дулааны сүлжээ, хүнс хадгалалт, байгаль орчны хяналтын байгууллагуудтай хамтарч туршилтын систем байршуулахад бэлэн.", en: "We are ready to run pilot deployments with rail, district heating, cold-storage and environmental monitoring organisations."}
-footer: {mn: "MoNIoTR, IoT судалгааны баг, ШУТИС-МХТС", en: "MoNIoTR, IoT Research Team, MUST School of ICT"}
+footer: {mn: "MonIoTR, IoT судалгааны баг, ШУТИС-МХТС", en: "MonIoTR, IoT Research Team, MUST School of ICT"}

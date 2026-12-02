@@ -1,7 +1,7 @@
 # Шинэ мэдээг жагсаалтын ЭХЭНД нэмнэ.
 - date: "2026.12"
   title: {mn: Багийн вэб сайт нээгдлээ, en: Team website launched}
-  text: {mn: "MoNIoTR багийн хоёр хэлтэй вэб сайтын эхний хувилбар.", en: "First version of the bilingual MoNIoTR website."}
+  text: {mn: "MonIoTR багийн хоёр хэлтэй вэб сайтын эхний хувилбар.", en: "First version of the bilingual MonIoTR website."}
 - date: "2026"
   title: {mn: Ачааны галт тэрэгний энерги хураагчийн өгүүлэл IET Intelligent Transport Systems сэтгүүлд хэвлэгдлээ, en: Freight-train energy harvester paper published in IET Intelligent Transport Systems}
   text: {mn: "Монголын төмөр замын ачааны вагонд хийсэн хэмжилтэд үндэслэсэн хоёр давтамжийн пьезоэлектрик хураагч.", en: "A dual-frequency piezoelectric harvester based on measurements on Mongolian freight wagons."}

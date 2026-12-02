@@ -1,6 +1,6 @@
 <svg viewBox="0 0 1600 360" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b4ea2"/><stop offset="1" stop-color="#3f86d8"/></linearGradient>
-<g id="node"><rect x="-9" y="-30" width="18" height="30" rx="3" fill="#f4f7fc"/><rect x="-9" y="-30" width="6" height="30" rx="2" fill="#c7d3e6"/><line x1="0" y1="-30" x2="0" y2="-58" stroke="#f4f7fc" stroke-width="3"/><circle cx="0" cy="-60" r="4" fill="#ffd35a"/><rect x="-5" y="-24" width="10" height="6" rx="1" fill="#0b4ea2"/></g></defs>
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d3a8f"/><stop offset="1" stop-color="#4a5fc4"/></linearGradient>
+<g id="node"><rect x="-9" y="-30" width="18" height="30" rx="3" fill="#f4f7fc"/><rect x="-9" y="-30" width="6" height="30" rx="2" fill="#c7d3e6"/><line x1="0" y1="-30" x2="0" y2="-58" stroke="#f4f7fc" stroke-width="3"/><circle cx="0" cy="-60" r="4" fill="#ffd35a"/><rect x="-5" y="-24" width="10" height="6" rx="1" fill="#2d3a8f"/></g></defs>
 <rect width="1600" height="360" fill="url(#sky)"/>
 <circle cx="1320" cy="70" r="34" fill="#ffe7a3" opacity=".9"/>
 <path d="M0 230 C200 170 380 200 560 175 S900 150 1080 185 1400 160 1600 190 V360 H0Z" fill="#5d93d6" opacity=".55"/>
