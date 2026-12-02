@@ -12,6 +12,7 @@
 <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
 <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
 <link rel="alternate" hreflang="{% if L == 'en' %}mn{% else %}en{% endif %}" href="{{ other | absolute_url }}">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <header class="band"><div class="wrap">
@@ -21,5 +22,16 @@
 </div></header>
 <main>{{ content }}</main>
 <footer class="band"><div class="wrap"><span>© {{ site.time | date: '%Y' }} {{ T.footer[L] }}</span><a href="mailto:batdalai@must.edu.mn">batdalai@must.edu.mn</a></div></footer>
+<script>
+{
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (still) document.querySelectorAll('.scene svg').forEach(s => s.pauseAnimations());
+  // fade in content blocks as they scroll into view
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {rootMargin: '0px 0px -8% 0px'});
+  document.querySelectorAll('main h2, .card, .proj, .news, .yg, .prose > *').forEach((el, i) => { el.classList.add('reveal'); el.style.transitionDelay = (i % 4) * 60 + 'ms'; io.observe(el); });
+  // count up the hero figures
+  if (!still) document.querySelectorAll('.figs b').forEach(b => { const n = +b.textContent, t0 = performance.now(); const f = t => { const k = Math.min(1, (t - t0) / 1200); b.textContent = Math.round(n * (1 - (1 - k) ** 3)); if (k < 1) requestAnimationFrame(f); }; requestAnimationFrame(f); });
+}
+</script>
 </body>
 </html>
