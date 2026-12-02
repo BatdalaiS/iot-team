@@ -1,0 +1,3 @@
+{%- assign T = site.data.i18n -%}{%- assign L = page.lang -%}
+<section class="band"><div class="wrap"><h2>{{ T.areas[L] }}</h2>{% include areas.html %}</div></section>
+<section class="band"><div class="wrap"><h2>{{ T.projects[L] }}</h2>{% for p in site.data.projects %}{% include project.html p=p %}{% endfor %}</div></section>

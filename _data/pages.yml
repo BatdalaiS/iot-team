@@ -1,0 +1,6 @@
+- {key: home, path: ""}
+- {key: team, path: "team/"}
+- {key: research, path: "research/"}
+- {key: publications, path: "publications/"}
+- {key: news, path: "news/"}
+- {key: contact, path: "contact/"}

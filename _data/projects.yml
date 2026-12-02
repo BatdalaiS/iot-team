@@ -1,0 +1,21 @@
+- page: research/wildfire/
+  name: {mn: Тал хээрийн түймрийг эрт илрүүлэх систем, en: Steppe wildfire early detection}
+  status: {mn: Хөгжүүлж буй, en: In development}
+  text: {mn: "LoRaWAN-д суурилсан бага чадлын мэдрэгч зангилаа (RAK3172), 4G/Starlink холболттой ChirpStack Gateway Mesh, түймрийг эрт илрүүлэх ML аномали илрүүлэлт.", en: "Low-power LoRaWAN sensor nodes (RAK3172), a ChirpStack gateway mesh with 4G/Starlink backhaul, and ML anomaly detection to flag fires early."}
+  tags: [LoRaWAN, RAK3172, ChirpStack, Starlink, ML]
+- name: {mn: Ачааны галт тэрэгний хяналтын энерги хураагч, en: Energy harvester for freight train monitoring}
+  status: {mn: "Хэвлэгдсэн, дараагийн шат", en: "Published, next phase"}
+  text: {mn: "Монголын төмөр замын ачааны вагонд хийсэн хурдатгалын хээрийн хэмжилтэд үндэслэн 138 Hz (ачаагүй) ба 198 Hz (ачаатай) хоёр резонанстай пьезоэлектрик консол хураагч. COMSOL FEM-ээр баталгаажуулж, IET Intelligent Transport Systems (2026)-д хэвлэгдсэн.", en: "A dual-resonance piezoelectric cantilever (138 Hz empty, 198 Hz loaded) designed from field accelerometer data on Mongolian freight wagons. Validated with COMSOL FEM and published in IET Intelligent Transport Systems (2026)."}
+  tags: [Piezoelectric, COMSOL, Railway]
+- name: {mn: LoRaWAN cold chain хяналт, en: LoRaWAN cold chain monitoring}
+  status: {mn: Прототип, en: Prototype}
+  text: {mn: "RAK4631 төхөөрөмж, Cayenne LPP формат, ChirpStack ба ThingsBoard-ын бүрэн интеграц.", en: "RAK4631 devices with Cayenne LPP payloads, fully integrated with ChirpStack and ThingsBoard."}
+  tags: [RAK4631, ThingsBoard, Cold chain]
+- name: {mn: Төвлөрсөн LoRa mesh чиглүүлэлт, en: Centralised LoRa mesh routing}
+  status: {mn: Үргэлжилж буй судалгаа, en: Ongoing research}
+  text: {mn: "Гарц дээр тооцоолох ETX өртөгтэй Dijkstra чиглүүлэлт, энерги хураалтыг харгалзсан зам сонголт. OMNeT++/FLoRa, NS-3 симуляц.", en: "Gateway-computed Dijkstra routing over ETX link costs with energy-harvesting-aware path selection, simulated in OMNeT++/FLoRa and NS-3."}
+  tags: [OMNeT++, NS-3, Routing]
+- name: {mn: FSO холбооны OAM shift keying, en: OAM shift keying for FSO links}
+  status: {mn: Үргэлжилж буй судалгаа, en: Ongoing research}
+  text: {mn: "8-ary OAM shift keying, агаар мандлын турбулент ба фазын гажилтын нөлөө, time-spacing аргаар сайжруулсан декодчлол.", en: "8-ary OAM shift keying, the effect of atmospheric turbulence and phase distortion, and improved decoding with time-spacing."}
+  tags: [FSO, OAM, Photonics]

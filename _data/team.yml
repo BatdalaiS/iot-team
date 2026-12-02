@@ -1,0 +1,46 @@
+# Гишүүн нэмэх: доорх нэг блокийг хуулж засна. photo: assets/img/ доторх файл (байхгүй бол initials харагдана)
+- id: batdalai
+  name: {mn: С.Батдалай, en: Batdalai Sukh}
+  degree: Ph.D
+  initials: СБ
+  photo: batdalai.jpg
+  role: {mn: "Багийн ахлагч, дэд профессор", en: "Team lead, Associate Professor"}
+  bio:
+    mn: "2019 онд Японы Токушимагийн их сургуульд оптик системийн инженерчлэлээр доктор хамгаалсан. ШУТИС-д 15 гаруй жил багшилж байна. Одоо Монголын нөхцөлд тохирсон IoT систем, LoRaWAN, чичиргээний энерги хураагчид төвлөрч ажилладаг."
+    en: "Ph.D in optical systems engineering, Tokushima University, Japan (2019). Over 15 years teaching at MUST. Now focused on IoT systems for Mongolian conditions: LoRaWAN networks and vibration energy harvesting."
+  tags: [LoRaWAN, Energy harvesting, Optical networks]
+  email: batdalai@must.edu.mn
+- id: munkhbayar
+  name: {mn: А.Мөнхбаяр, en: Munkhbayar Adiya}
+  degree: Ph.D
+  initials: АМ
+  role: {mn: "Судлаач, дэд профессор", en: "Researcher, Associate Professor"}
+  bio:
+    mn: "2020 онд Токушимагийн их сургуульд систем инновацийн инженерчлэлээр доктор хамгаалсан. 2011 оноос ШУТИС-МХТС-д ажиллаж байна. Чөлөөт орон зайн оптик холбоо, OAM shift keying, оптик долгион хөтлөгч хэлхээг судалдаг."
+    en: "Ph.D in system innovation engineering, Tokushima University (2020). At MUST School of ICT since 2011. Works on free-space optical links, OAM shift keying and optical waveguide circuits."
+  tags: [FSO, OAM-SK, DWDM]
+- id: erdenechimeg
+  name: {mn: Г.Эрдэнэчимэг, en: Erdenechimeg Gansukh}
+  degree: MSc
+  initials: ГЭ
+  photo: erdenechimeg.png
+  role: {mn: "Судлаач, ахлах багш", en: "Researcher, Senior Lecturer"}
+  bio:
+    mn: "ШУТИС-ийн Нээлттэй боловсролын төвийн ахлах багш, 2002 оноос багшилж байна. ШУТИС-МХТС-ийн докторант. Онлайн сургалтын технологи, цахим тест, компьютерийн загварчлал, хиймэл оюун, өгөгдөл боловсруулалтыг судалдаг."
+    en: "Senior Lecturer at the MUST Open Education Centre, teaching since 2002, and a doctoral candidate at the School of ICT. Works on e-learning technology, e-testing, computer modelling, AI and data processing."
+  tags: [AI, Data processing, E-learning]
+  email: gerdenechimeg@must.edu.mn
+- id: nyamsuren
+  name: {mn: П.Нямсүрэн, en: Nyamsuren P.}
+  degree: Ph.D
+  initials: ПН
+  role: {mn: Судлаач, en: Researcher}
+- id: buyankhishig
+  name: {mn: З.Буянхишиг, en: Buyankhishig Zundui}
+  degree: Ph.D
+  initials: ЗБ
+  role: {mn: "Судлаач, дэд профессор", en: "Researcher, Associate Professor"}
+  bio:
+    mn: "1991 онд ТИС-ийг холбооны инженерээр төгссөн. 2003 онд «Монгол Улсын хөдөөгийн холбооны загвар ба хэрэгцээ» сэдвээр доктор (Ph.D) хамгаалж, 2005 онд дэд профессор цол хүртсэн. WDM/PON оптик сүлжээ, хөдөөгийн болон үүрэн холбоо, цахилгаан холбоо ба оптик холбооны үндэсний стандартыг боловсруулахад оролцсон. «Оптик нягтруулга», «Дохио дамжуулах онол», «Гэрлэн долгионы холбооны үндэс» сурах бичгийн зохиогч."
+    en: "Graduated as a communications engineer in 1991. Ph.D (2003) on a model of rural telecommunication for Mongolia; Associate Professor since 2005. Works on WDM/PON optical access networks and rural and mobile networks, and co-authored the Mongolian national standards for telecommunications and optical communication. Author of textbooks on optical multiplexing, signal transmission theory and lightwave communication."
+  tags: [WDM/PON, Optical networks, Rural telecom]

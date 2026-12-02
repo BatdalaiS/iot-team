@@ -1,0 +1,41 @@
+nav:
+  home: {mn: Нүүр, en: Home}
+  team: {mn: Баг, en: Team}
+  research: {mn: "Судалгаа, төсөл", en: Research}
+  publications: {mn: Бүтээл, en: Publications}
+  news: {mn: Мэдээ, en: News}
+  contact: {mn: Холбоо барих, en: Contact}
+brand: {mn: "MoNIoTR · IoT судалгааны баг", en: "MoNIoTR · IoT Research Team"}
+unit: {mn: "Мэдээлэл, Холбооны Технологийн Сургууль · ШУТИС", en: "School of Information and Communication Technology · MUST"}
+title: {mn: Монголын нөхцөлд ажиллах IoT систем, en: IoT systems built for Mongolian conditions}
+lead: {mn: "Бид тал хээр, төмөр зам, хүйтэн уур амьсгалд ажиллах бага чадлын мэдрэгчийн сүлжээ, энерги хураагч төхөөрөмж, оптик холбоог судалж, бүтээж, туршдаг.", en: "We design, build and field-test low-power sensor networks, energy-harvesting devices and optical links that work on the steppe, on the railway and in deep cold."}
+f1: {mn: судлаач, en: researchers}
+f2: {mn: Ph.D зэрэгтэй, en: hold a Ph.D}
+f3: {mn: төсөл, en: projects}
+f4: {mn: бүтээл, en: publications}
+areas: {mn: Судалгааны чиглэл, en: Research areas}
+projects: {mn: Төслүүд, en: Projects}
+latest: {mn: Сүүлийн мэдээ, en: Latest news}
+all_news: {mn: Бүх мэдээ, en: All news}
+recent: {mn: Сүүлийн бүтээл, en: Recent publications}
+all_pubs: {mn: Бүх бүтээл, en: All publications}
+team_h: {mn: Судалгааны баг, en: Our team}
+cv_wait: {mn: "Намтрыг удахгүй нэмнэ.", en: "Profile coming soon."}
+pubs_h: {mn: Эрдэм шинжилгээний бүтээл, en: Publications}
+all: {mn: Бүгд, en: All}
+member: {mn: Гишүүн, en: Member}
+types:
+  journal: {mn: Сэтгүүл, en: Journal}
+  intl: {mn: Олон улсын хурал, en: International conference}
+  local: {mn: Дотоодын хурал, en: Domestic conference}
+  book: {mn: "Ном, гарын авлага", en: "Books, manuals"}
+contact_lead: {mn: "Хамтарсан судалгаа, оюутны дадлага, туршилтын байршуулалтын талаар бидэнтэй холбогдоорой.", en: "Get in touch about joint research, student internships or pilot deployments."}
+lead_role: {mn: Багийн ахлагч, en: Team lead}
+email: {mn: И-мэйл, en: Email}
+address: {mn: Хаяг, en: Address}
+address_v: {mn: "ШУТИС, Мэдээлэл, Холбооны Технологийн Сургууль, Улаанбаатар, Монгол Улс", en: "MUST, School of ICT, Ulaanbaatar, Mongolia"}
+students: {mn: Оюутнуудад, en: For students}
+students_t: {mn: "LoRaWAN, embedded систем, оптик холбооны чиглэлээр бакалавр, магистрын судалгаа хийх оюутнуудыг урьж байна. Сонирхсон чиглэлээ бичээд и-мэйл илгээнэ үү.", en: "We welcome bachelor and master students interested in LoRaWAN, embedded systems or optical communication. Email us with the topic you would like to work on."}
+partners: {mn: Түншүүдэд, en: For partners}
+partners_t: {mn: "Төмөр зам, дулааны сүлжээ, хүнс хадгалалт, байгаль орчны хяналтын байгууллагуудтай хамтарч туршилтын систем байршуулахад бэлэн.", en: "We are ready to run pilot deployments with rail, district heating, cold-storage and environmental monitoring organisations."}
+footer: {mn: "MoNIoTR, IoT судалгааны баг, ШУТИС-МХТС", en: "MoNIoTR, IoT Research Team, MUST School of ICT"}

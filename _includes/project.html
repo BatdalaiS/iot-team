@@ -1,0 +1,2 @@
+{%- if page.lang == 'en' %}{% assign base = '/en/' %}{% else %}{% assign base = '/' %}{% endif -%}
+<div class="proj"><div><h3>{% if include.p.page %}<a href="{{ base | append: include.p.page | relative_url }}">{{ include.p.name[page.lang] }} →</a>{% else %}{{ include.p.name[page.lang] }}{% endif %}</h3><div class="st">{{ include.p.status[page.lang] }}</div></div><div><p>{{ include.p.text[page.lang] }}</p>{% for t in include.p.tags %}<span class="tag">{{ t }}</span>{% endfor %}</div></div>

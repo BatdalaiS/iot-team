@@ -1,0 +1,4 @@
+title: MoNIoTR
+url: https://batdalais.github.io
+baseurl: /iot-team   # sict.edu.mn дэд домэйн холбоход "" болгоно
+exclude: [README.md]

@@ -1,0 +1,32 @@
+{%- assign T = site.data.i18n -%}{%- assign L = page.lang -%}
+<section class="band"><div class="wrap"><h2>{{ T.pubs_h[L] }}</h2>
+<div class="filters" id="filters">
+  <button type="button" data-type="all" aria-pressed="true">{{ T.all[L] }} ({{ site.data.publications.size }})</button>
+  {%- for t in T.types %}{% assign n = site.data.publications | where: 'type', t[0] %}
+  <button type="button" data-type="{{ t[0] }}" aria-pressed="false">{{ t[1][L] }} ({{ n.size }})</button>
+  {%- endfor %}
+  <select id="member" aria-label="{{ T.member[L] }}"><option value="">{{ T.member[L] }}: {{ T.all[L] }}</option>{% for m in site.data.team %}<option value="{{ m.id }}">{{ m.name[L] }}</option>{% endfor %}</select>
+</div>
+{%- assign years = site.data.publications | group_by: 'year' -%}
+{%- for y in years %}
+<div class="yg"><div class="year">{{ y.name }}</div><ul class="pubs">{% for p in y.items %}{% include pub.html p=p %}{% endfor %}</ul></div>
+{%- endfor %}
+</div></section>
+<script>
+{
+  let type = 'all', member = '';
+  const f = document.getElementById('filters');
+  function apply() {
+    document.querySelectorAll('.yg').forEach(g => {
+      let any = false;
+      g.querySelectorAll('li').forEach(li => {
+        const ok = (type == 'all' || li.dataset.type == type) && (!member || li.dataset.members.split(' ').includes(member));
+        li.hidden = !ok; any ||= ok;
+      });
+      g.hidden = !any;
+    });
+  }
+  f.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; type = b.dataset.type; f.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x == b)); apply(); });
+  document.getElementById('member').addEventListener('change', e => { member = e.target.value; apply(); });
+}
+</script>

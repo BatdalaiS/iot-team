@@ -1,0 +1,10 @@
+{%- assign T = site.data.i18n -%}{%- assign L = page.lang -%}
+<section class="band"><div class="wrap"><h2>{{ T.nav.contact[L] }}</h2><div class="split">
+  <div><p style="font-size:18px">{{ T.contact_lead[L] }}</p>
+    <dl><dt>{{ T.lead_role[L] }}</dt><dd>{% if L == 'en' %}Dr. Batdalai Sukh{% else %}С.Батдалай, Ph.D{% endif %}</dd>
+    <dt>{{ T.email[L] }}</dt><dd><a href="mailto:batdalai@must.edu.mn">batdalai@must.edu.mn</a></dd>
+    <dt>{{ T.address[L] }}</dt><dd>{{ T.address_v[L] }}</dd></dl>
+    <iframe class="map" title="{{ T.address[L] }}" loading="lazy" src="https://maps.google.com/maps?q=MUST+School+of+Information+and+Communication+Technology+Ulaanbaatar&output=embed"></iframe>
+  </div>
+  <div class="grid" style="grid-template-columns:minmax(0,1fr);align-content:start"><div class="card"><h3>{{ T.students[L] }}</h3><p>{{ T.students_t[L] }}</p></div><div class="card"><h3>{{ T.partners[L] }}</h3><p>{{ T.partners_t[L] }}</p></div></div>
+</div></div></section>

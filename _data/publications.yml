@@ -1,0 +1,691 @@
+# Бүтээлийн жагсаалт. type: journal | intl | local | book. members: багийн гишүүдийн id (team.yml)
+- year: 2026
+  type: local
+  title: "Assessment of vibration energy harvesting potential on Mongolian freight trains for IoT applications"
+  authors: "S. Batdalai, P. Nyamsuren, and M. Ulzii-Orshikh"
+  venue: "in Proc. MMT-2026, Ulaanbaatar, Mongolia, 2026"
+  members: [batdalai, nyamsuren]
+- year: 2026
+  type: journal
+  title: "Dual-frequency piezoelectric vibration energy harvester for IoT-based real-time freight train health monitoring in Mongolia"
+  authors: "B. Pumbuurei, B. Sukh, N. Purevsuren, B. Zundui, M. Tashkyen, and H. Park"
+  venue: "IET Intelligent Transport Systems, vol. 20, no. 1, e70231, 2026. doi: 10.1049/itr2.70231"
+  members: [batdalai, buyankhishig]
+- year: 2026
+  type: local
+  title: "FSO холбооны системийн бит алдааны магадлалын үнэлгээ"
+  authors: "Ulzii-Orshikh Manjaa, Khurelbaatar Tseveenjav, and Munkhbayar Adiya"
+  venue: "in Proc. MMT2026, Ulaanbaatar, Mongolia, May 2026"
+  members: [munkhbayar]
+- year: 2026
+  type: local
+  title: "Чөлөөт орон зайд ОӨМ бүхий дохиог дамжуулахад турбуленсийн нөлөөлөх нөлөөллийн судалгаа"
+  authors: "Namuundari G. and Munkhbayar Adiya"
+  venue: "in Proc. MMT2026, Ulaanbaatar, Mongolia, May 2026"
+  members: [munkhbayar]
+- year: 2024
+  type: local
+  title: "Orbital Angular Momentum Shift Keying (OAM-SK) with improved time-spacing for FSO"
+  authors: "Munkhbayar Adiya, and Nyam-Erdene Odbayar"
+  venue: "in Proc. MMT2024, Ulaanbaatar, Mongolia, May 2024"
+  members: [munkhbayar]
+- year: 2024
+  type: local
+  title: "Гидропоник системийн шим тэжээлийн уусмалын тун тааруулах төхөөрөмжийн хөгжүүлэлт"
+  authors: "S. Batdalai"
+  venue: "[Development of a nutrient solution dosing device for hydroponic systems], in Proc. Spring Semester 2023/2024 Scientific Conference, School of ICT, MUST, Ulaanbaatar, 2024"
+  members: [batdalai]
+- year: 2024
+  type: local
+  title: "Нано хиймэл дагуулын системийн аюулгүй байдлын зарим асуудлууд"
+  authors: "E. Erdenetuya and S. Batdalai"
+  venue: "[Some security issues of nanosatellite systems], poster, Mongolian Information Technology 2024 (MIT-2024), Ulaanbaatar, 2024"
+  members: [batdalai]
+- year: 2022
+  type: intl
+  title: "Orbital Angular Momentum Shift Keying (OAM-SK) with time-spacing for FSO"
+  authors: "Dolgorsuren Dulamjav, Munkhbayar Adiya, Hiroki Kishikawa, and Buyankhishig Zundui"
+  venue: "in 27th MicroOptics Conference (MOC2022), Jena, Germany, Sept. 2022"
+  members: [munkhbayar, buyankhishig]
+- year: 2022
+  type: intl
+  title: "The development of the game-theory approach based on genetic algorithm for cooperative ranked queue …"
+  authors: "L. Erdenebayar, N. Chuluunbandi, B. Otgonbayar, G. Khishigjargal, S. Batdalai, and Ch. Ganbaatar"
+  venue: "in Proc. 8th Int. Integrated Conf. & Concert on Convergence (IICCC 2022), Ulaanbaatar, 2022. ISSN 2384-4418"
+  members: [batdalai]
+- year: 2021
+  type: journal
+  title: "Broadband silicon core photonics crystal fiber polarization filter based on surface plasmon resonance effect"
+  authors: "Yi-Lin Yu, Hiroki Kishikawa, Shien-Kuei Liaw, Munkhbayar Adiya, and Nobuo Goto"
+  venue: "Optics Communications, vol. 482, 2021"
+  members: [munkhbayar]
+- year: 2021
+  type: local
+  title: "LoRa сүлжээний тэжээл зарцуулалтыг удирдах алгоритмын хөгжүүлэлт"
+  authors: "L. Erdenebayar, N. Chuluunbandi, and S. Batdalai"
+  venue: "[Development of a power-consumption management algorithm for LoRa networks], in Цахим Үндэстэн-100 (Digital Nation-100), Ulaanbaatar, 2021"
+  members: [batdalai]
+- year: 2020
+  type: intl
+  title: "Optical signal transmission with 8-ary OAM shift keying through the FSO communication link with phase distortion"
+  authors: "Munkhbayar Adiya, Hiroki Kishikawa, and Nobuo Goto"
+  venue: "in 6th Int. Forum on Advanced Technologies (IFAT2020), Tokushima, Japan, Mar. 2020"
+  members: [munkhbayar]
+- year: 2019
+  type: intl
+  title: "8-ary OAM shift keying for FSO link with atmospheric turbulence"
+  authors: "Munkhbayar Adiya, Hiroki Kishikawa, and Nobuo Goto"
+  venue: "in OSA Advanced Photonics Congress (AP2019), San Francisco, USA, Jul. 2019, paper SpTh3E.6"
+  members: [munkhbayar]
+- year: 2019
+  type: journal
+  title: "8-ary OAM shift keying for free-space optical communication system"
+  authors: "Munkhbayar Adiya, Hiroki Kishikawa, Nobuo Goto, and Ganbold Shagdar"
+  venue: "Optical Engineering, OE191432, 2019"
+  members: [munkhbayar]
+- year: 2019
+  type: intl
+  title: "Atmospheric turbulence effects on LG-beam based OAM transmission for OAM shift keying"
+  authors: "Munkhbayar Khurelbaatar, Munkhbayar Adiya, Hiroki Kishikawa, and Nobuo Goto"
+  venue: "in 5th Int. Forum on Advanced Technologies (IFAT2019), Taipei, Taiwan, Mar. 2019, paper FS32"
+  members: [munkhbayar]
+- year: 2019
+  type: intl
+  title: "Efficient decoding method for M-ary OAM shift keying in FSO link"
+  authors: "Munkhbayar Adiya, Hiroki Kishikawa, and Nobuo Goto"
+  venue: "in 24th MicroOptics Conference (MOC2019), Toyama, Japan, Nov. 2019, paper P-45"
+  members: [munkhbayar]
+- year: 2019
+  type: local
+  title: "HMCC dataset: MNIST like dataset of handwritten Mongolian Cyrillic characters"
+  authors: "Д.Энхбаатар, Г.Эрдэнэчимэг"
+  venue: "ММТ-2019 эрдэм шинжилгээний хурлын эмхэтгэл, Улаанбаатар, 2019, х.20–28"
+  members: [erdenechimeg]
+- year: 2019
+  type: intl
+  title: "Proposal of integrated-optical circuit for recognition of 8PSK-coded labels"
+  authors: "Munkhbayar Adiya, Nyam-Erdene Odbayar, Hiroki Kishikawa, and Nobuo Goto"
+  venue: "in European Conf. on Integrated Optics (ECIO2019), Ghent, Belgium, Apr. 2019, paper W.Po1.29"
+  members: [munkhbayar]
+- year: 2019
+  type: journal
+  title: "Waveguide-type optical circuits for recognition of optical 8PSK-coded labels"
+  authors: "Munkhbayar Adiya, Nyam-Erdene Odbayar, Hiroki Kishikawa, Nobuo Goto, and Ganbold Shagdar"
+  venue: "Japanese Journal of Applied Physics, Part 1 (Special Issues), vol. 58, no. SJ, pp. SJJA01-1–SJJA01-8, 2019"
+  members: [munkhbayar]
+- year: 2019
+  type: book
+  title: "Мэдээллийн технологийн хэрэглээ: гарын авлага"
+  authors: "Г.Эрдэнэчимэг"
+  venue: "Улаанбаатар, 2019"
+  members: [erdenechimeg]
+- year: 2019
+  type: book
+  title: "Мэдээллийн технологийн хэрэглээ: лабораторийн удирдамж"
+  authors: "Г.Эрдэнэчимэг"
+  venue: "Улаанбаатар, 2019"
+  members: [erdenechimeg]
+- year: 2018
+  type: intl
+  title: "8-ary orbital angular momentum shift keying using 8PSK recognition circuit for FSO communication"
+  authors: "Munkhbayar Adiya, Hiroki Kishikawa, and Nobuo Goto"
+  venue: "in OSA Advanced Photonics Congress 2018, Zurich, Switzerland, Jul. 2018, paper SpTh3G.4"
+  members: [munkhbayar]
+- year: 2018
+  type: intl
+  title: "Dynamic Wavelength and Bandwidth allocation algorithm in WDM/TDM PON networks"
+  authors: "З.Буянхишиг, Ш.Ганболд, Б.Цэрэнлхам"
+  venue: "The 13th International Forum on Strategic Technology 2018, 2018,3713"
+  members: [buyankhishig]
+- year: 2018
+  type: intl
+  title: "Optical waveguide-type circuit for recognition of two-symbol 8PSK-coded labels from maximum-output"
+  authors: "Munkhbayar Adiya, Nyam-Erdene Odbayar, Hiroki Kishikawa, and Nobuo Goto"
+  venue: "in 23rd MicroOptics Conference (MOC2018), Taipei, Taiwan, Oct. 2018, paper J-3"
+  members: [munkhbayar]
+- year: 2018
+  type: intl
+  title: "Performance verification of optical modulation format conversion from 16QAM to symbol rate doubled QPSK"
+  authors: "B. Sukh, H. Kishikawa, and N. Goto"
+  venue: "in OSA Advanced Photonics Congress 2018, Zurich, Switzerland, Jul. 2018, paper JTu5A.60"
+  members: [batdalai]
+- year: 2018
+  type: intl
+  title: "Proposal of integrated-optical circuit for recognition of 8PSK-coded label for photonic router"
+  authors: "Nyam-Erdene Odbayar, Munkhbayar Adiya, Hiroki Kishikawa, and Nobuo Goto"
+  venue: "in 13th Pacific Rim Conf. on Lasers and Electro-Optics (CLEO-PR 2018), Hong Kong, Jul.–Aug. 2018, paper W4J.7"
+  members: [munkhbayar]
+- year: 2018
+  type: local
+  title: "WDM-EPON сүлжээний сайжруулсан DWBA алгоритм"
+  authors: "З.Буянхишиг, Ш.Ганболд, Б.Цэрэнлхам"
+  venue: "Харилцаа холбоо, мэдээллийн технологийн Өнөө ба Ирээдүй-2018, 2018,199-205"
+  members: [buyankhishig]
+- year: 2018
+  type: intl
+  title: "Оюутны мэдлэгийн үнэлгээний чанарыг сайжруулахад асуудлын шинжилгээний аргыг хэрэглэх нь"
+  authors: "Г.Эрдэнэчимэг, М.Өлзий-Орших"
+  venue: "IMT-2018 Олон улсын эрдэм шинжилгээний хурлын эмхэтгэл, Улаанбаатар, 2018, х.113–116"
+  members: [erdenechimeg]
+- year: 2017
+  type: journal
+  title: "All-optical modulation format conversion from QPSK to symbol rate doubled BPSK using FWM and pulse width compression"
+  authors: "B. Sukh, H. Kishikawa, N. Goto, and G. Shagdar"
+  venue: "Journal of Lightwave Technology, vol. 35, no. 19, pp. 4219–4226, Oct. 2017. doi: 10.1109/JLT.2017.2736001"
+  members: [batdalai]
+- year: 2017
+  type: intl
+  title: "Performance verification of all-optical modulation format conversion from QPSK to symbol rate doubled BPSK"
+  authors: "B. Sukh, H. Kishikawa, and N. Goto"
+  venue: "in Advanced Photonics 2017 (IPR, NOMA, Sensors, Networks, SPPCom, PS), OSA Technical Digest, Optical Society of America, 2017, paper JTu4A.23"
+  members: [batdalai]
+- year: 2017
+  type: intl
+  title: "Reverse conversion of modulation format from QPSK to BPSK using FWM, interference, and comb-like profiled fiber"
+  authors: "B. Sukh, H. Kishikawa, N. Goto, O. Jargalsaikhan, and M. Adiya"
+  venue: "in Proc. 13th Int. Conf. Technology and Innovation (KHURELTOGOOT-2017), Ulaanbaatar, Mongolia, Oct. 2017. — Best Research Paper Award"
+  members: [batdalai, munkhbayar]
+- year: 2017
+  type: book
+  title: "Нийлмэл сургалтын хөтөлбөр, хичээлийн хөтөлбөр боловсруулах арга зүйн зөвлөмж"
+  authors: "А.Мөнхбаяр"
+  venue: "БСШУСЯ, Азийн хөгжлийн банк, Дээд боловсролын шинэчлэлийн төсөл, 2017.12.20, 155 х"
+  members: [munkhbayar]
+- year: 2017
+  type: book
+  title: "Хөтөлбөрийн боловсролын зорилго зорилтууд, суралцахуйн үр дүнгүүдийг тодорхойлох арга зүйн зөвлөмж"
+  authors: "А.Мөнхбаяр"
+  venue: "БСШУСЯ, Азийн хөгжлийн банк, Дээд боловсролын шинэчлэлийн төсөл, 2017.12.20, 155 х"
+  members: [munkhbayar]
+- year: 2017
+  type: book
+  title: "Цахилгаан холбоо бакалаврын хөтөлбөрийн олон улсын магадлан итгэмжлэлийн өөрийн үнэлгээний тайлан"
+  authors: "А.Мөнхбаяр"
+  venue: "ШУТИС-МХТС, 2017.12.26, 319 х. (боловсруулсан)"
+  members: [munkhbayar]
+- year: 2016
+  type: intl
+  title: "Characteristics of pulse compression technique for QPSK signal using HNLF and SMF"
+  authors: "B. Sukh, H. Kishikawa, and N. Goto"
+  venue: "in 電気関係学会四国支部連合大会 (Joint Convention of Electrical and Related Engineers, Shikoku Section), Japan, Sept. 2016, paper 12-23"
+  members: [batdalai]
+- year: 2016
+  type: intl
+  title: "Pulse compression technique applied to QPSK signal using HNLF and SMF"
+  authors: "B. Sukh, H. Kishikawa, and N. Goto"
+  venue: "in Optics & Photonics Taiwan, Int. Conf. (OPTIC 2016), Taipei, Taiwan, Dec. 2016, paper 270018"
+  members: [batdalai]
+- year: 2016
+  type: local
+  title: "Хөтөлбөрийн боловсролын зорилго зорилт, суралцахуйн үр дүнг оновчтой тодорхойлох нь"
+  authors: "А.Мөнхбаяр, Н.Эрдэнэхүү"
+  venue: "Үр дүнд суурилсан боловсрол-2016, 2016.12.23, х.20–26"
+  members: [munkhbayar]
+- year: 2016
+  type: intl
+  title: "Цахим сургалтыг хянах, тайлагнах стандартууд"
+  authors: "Г.Эрдэнэчимэг"
+  venue: "IMT-2016 Олон улсын эрдэм шинжилгээний хурлын эмхэтгэл, Улаанбаатар, 2016, х.38–41"
+  members: [erdenechimeg]
+- year: 2015
+  type: local
+  title: "DWDM системийн 10Gbps хурдтай дамжуулах байгууламжийн нэвтрүүлэх ба хүлээн авах хэсгийн симуляцийн судалгаа"
+  authors: "А.Мөнхбаяр, Б.Цэрэнлхам"
+  venue: "ШУТИС-МХТС Эрдэм шинжилгээний бүтээлийн эмхэтгэл №07/150, 2015.05.03, х.238"
+  members: [munkhbayar]
+- year: 2015
+  type: intl
+  title: "E-Testing program: Experimental results and prospectives"
+  authors: "G. Erdenechimeg"
+  venue: "III Российско-Монгольская конференция молодых ученых по математическому моделированию, вычислительно-информационным технологиям и управлению, Иркутск, 2015, с.5–10"
+  members: [erdenechimeg]
+- year: 2015
+  type: intl
+  title: "Evolution and Development of Mobile Communication Networks"
+  authors: "З.Буянхишиг, Yu.Otgonbaatar"
+  venue: "International Conference on Global Science and Technology Convergence, Proceeding The 6th Conference of MUSTAK-2015, 2015,pp.170-173"
+  members: [buyankhishig]
+- year: 2015
+  type: local
+  title: "Монгол Улсад 5G технологийг оновчтой хөгжүүлэх асуудалд"
+  authors: "З.Буянхишиг"
+  venue: "Магистрант, докторант оюутнуудын ЭШХ-ын эмхэтгэл, ШУТИС, 2015,20-22"
+  members: [buyankhishig]
+- year: 2015
+  type: book
+  title: "Мэдээллийн технологийн хэрэглээ"
+  authors: "Г.Эрдэнэчимэг"
+  venue: "Улаанбаатар, 2015"
+  members: [erdenechimeg]
+- year: 2015
+  type: intl
+  title: "Тестийн системүүдийн харьцуулсан судалгаа"
+  authors: "Г.Эрдэнэчимэг"
+  venue: "IMT-2015 Олон улсын эрдэм шинжилгээний хурлын эмхэтгэл, Улаанбаатар, 2015, х.23–31"
+  members: [erdenechimeg]
+- year: 2014
+  type: intl
+  title: "AC loss analyses of superconducting power transmission cables using narrow BSCCO tapes"
+  authors: "H. Noji and B. Sukh"
+  venue: "in 27th Int. Symp. Superconductivity (ISS 2014), Japan, 2014"
+  members: [batdalai]
+- year: 2014
+  type: local
+  title: "Information and Communication Technology: Some possibility to develop through solution of integrated network in other fields"
+  authors: "З.Буянхишиг"
+  venue: "Эрдэм шинжилгээний бүтээлийн эмхэтгэл №7, 2014,p 89"
+  members: [buyankhishig]
+- year: 2014
+  type: local
+  title: "Some results of challenges of developing E-Testing program"
+  authors: "G. Erdenechimeg"
+  venue: "ICT in EDU 2014, Ulaanbaatar, 2014"
+  members: [erdenechimeg]
+- year: 2014
+  type: intl
+  title: "Subscriber Reconfigurable TDM PON Architectures"
+  authors: "З.Буянхишиг"
+  venue: "7th International Conference on Ubi-Media Computing and Workshops. 2014, 2014,pp. 178-181"
+  members: [buyankhishig]
+- year: 2014
+  type: intl
+  title: "The global trends of e-waste issues and current situation of Mongolia"
+  authors: "З.Буянхишиг, Б.Энхжаргал"
+  venue: "The 7 th IEEE International Conference on Ubi Media Computing (UMEDIA 14), 2014,98"
+  members: [buyankhishig]
+- year: 2014
+  type: intl
+  title: "The urgent need for E-waste management in Mongolia"
+  authors: "З.Буянхишиг, Б.Энхжаргал"
+  venue: "The International Conference on Industrial Convergence Technology \"ICICT -2014\" , 2014,256"
+  members: [buyankhishig]
+- year: 2013
+  type: intl
+  title: "AC loss computation of single isolated superconducting tapes"
+  authors: "B. Sukh and H. Noji"
+  venue: "in COMSOL Conference 2013, Japan, 2013"
+  members: [batdalai]
+- year: 2013
+  type: intl
+  title: "Antenna tracking system for broadband portable terminal"
+  authors: "T. Batdorj, B. Sukh, and B. Zundui"
+  venue: "in 8th Int. Forum on Strategic Technology (IFOST 2013), Ulaanbaatar, Mongolia, 2013"
+  members: [batdalai, buyankhishig]
+- year: 2013
+  type: intl
+  title: "Comparative study on high order optical modulation formats"
+  authors: "З.Буянхишиг, Б.Цэрэнлхам, Ж.Оргил"
+  venue: "The 8th International Forum on Strategic Technology 2013, 2013,168-171"
+  members: [buyankhishig]
+- year: 2013
+  type: intl
+  title: "Information and Communication Technology: Some possibility to develop through solution of integrated network in other sectors of Mongolia"
+  authors: "З.Буянхишиг"
+  venue: "The 8th International Forum on Strategic Technology 2013, 2013,310-314"
+  members: [buyankhishig]
+- year: 2013
+  type: local
+  title: "Mach–Zehnder modulator"
+  authors: "T. Batdorj, B. Sukh, and B. Zundui"
+  venue: "in Proc. Research Conf. “Current and Future Trends of ICT”, Defence University of Mongolia, Ulaanbaatar, 2013"
+  members: [batdalai, buyankhishig]
+- year: 2013
+  type: intl
+  title: "Some possibility of E-integrated network solution"
+  authors: "З.Буянхишиг"
+  venue: "ICCST 2013, 2013,119"
+  members: [buyankhishig]
+- year: 2013
+  type: local
+  title: "Далайн оптик кабель суурилуулах технологийн судалгаа"
+  authors: "З.Буянхишиг, Ц.АРИУНАА, П.Нямсүрэн"
+  venue: "Холбоо, мэдээллийн технологийн өнөө ба ирээдүй-2013, 2013,88-96"
+  members: [buyankhishig, nyamsuren]
+- year: 2013
+  type: book
+  title: "Дохио дамжуулах онол"
+  authors: "З.Буянхишиг, Ж.Жавзансүрэн, Э.Эрдэнэтуяа"
+  venue: "Мөнхийн үсэг ISBN 978-99973-2-096-4, 2013,290 хуудас/ 24.16 х.х"
+  members: [buyankhishig]
+- year: 2013
+  type: intl
+  title: "Е-Тестийн программ боловсруулахад тулгарч буй асуудал, хэтийн төлөв, туршилт судалгааны зарим үр дүн"
+  authors: "Г.Эрдэнэчимэг"
+  venue: "IMT-2013 Олон улсын эрдэм шинжилгээний хурлын эмхэтгэл, Улаанбаатар, 2013"
+  members: [erdenechimeg]
+- year: 2013
+  type: book
+  title: "Компьютерийн хэрэглээ-1: лабораторийн ажлын удирдамж"
+  authors: "Г.Эрдэнэчимэг"
+  venue: "Улаанбаатар, 2013"
+  members: [erdenechimeg]
+- year: 2013
+  type: book
+  title: "Компьютерийн хэрэглээ-2: лабораторийн ажлын удирдамж"
+  authors: "Г.Эрдэнэчимэг"
+  venue: "Улаанбаатар, 2013"
+  members: [erdenechimeg]
+- year: 2013
+  type: local
+  title: "Мач-Зэндер модуляторын симулинк"
+  authors: "З.Буянхишиг, Б.Цэрэнлхам"
+  venue: "Эрдэм шинжилгээний бүтээлийн эмхэтгэл, 2013,181-186"
+  members: [buyankhishig]
+- year: 2013
+  type: local
+  title: "Монгол Улсын хөдөө орон нутгийн дамжуулах байгууламжийг өргөтгөн шинэчлэх"
+  authors: "З.Буянхишиг"
+  venue: "Мэдээлэл холбооны салбарын хөгжилд бидний гүйцэтгэх үүрэг - 2013, 2013,х 223-225"
+  members: [buyankhishig]
+- year: 2013
+  type: local
+  title: "Оптик модуляцийн симуляц"
+  authors: "З.Буянхишиг"
+  venue: "Холбоо мэдээллийн технологийн өнөө ба ирээдүй, 2013,52-57"
+  members: [buyankhishig]
+- year: 2013
+  type: book
+  title: "Оптик нягтруулга"
+  authors: "З.Буянхишиг"
+  venue: "Ном хур хэвлэлийн газар, 2013,262"
+  members: [buyankhishig]
+- year: 2012
+  type: local
+  title: "A study of FSO technology for Mongolian ICT network"
+  authors: "А.Мөнхбаяр, Ц.Ариунаа, П.Нямсүрэн, С.Батдалай"
+  venue: "Эрдэм шинжилгээний бүтээлийн эмхэтгэл, 2012.04.04, х.92–106"
+  members: [batdalai, munkhbayar, nyamsuren]
+- year: 2012
+  type: local
+  title: "FSO технологийг Монгол Улсын мэдээлэл холбооны сүлжээнд нэвтрүүлэх нь"
+  authors: "А.Мөнхбаяр, Ц.Ариунаа"
+  venue: "МХТС Эрдэм шинжилгээний бүтээлийн эмхэтгэл, 2012.04.04, х.33–36"
+  members: [munkhbayar]
+- year: 2012
+  type: intl
+  title: "In issue to Development of Information and Communication Technology in Mongolian health sector"
+  authors: "З.Буянхишиг"
+  venue: "I Technological Innovation in a Mobile Word Conference,Murcia University, 2012,p 79"
+  members: [buyankhishig]
+- year: 2012
+  type: intl
+  title: "Introduction of FSO technology for Mongolian ICT network"
+  authors: "А.Мөнхбаяр, Ц.Ариунаа, П.Нямсүрэн, С.Батдалай"
+  venue: "MUSTAK-2012, Улаанбаатар, 2012.04.06, х.44"
+  members: [batdalai, buyankhishig, munkhbayar, nyamsuren]
+- year: 2012
+  type: intl
+  title: "Some possibility of development information and communications integrated network in other fields"
+  authors: "З.Буянхишиг"
+  venue: "International conference on engineering-2012 (ICE-2012), 2012,p 215"
+  members: [buyankhishig]
+- year: 2012
+  type: local
+  title: "WDM-PON сүлжээний хэрэглэгчийн төхөөрөмжийн оновчтой сонголт"
+  authors: "З.Буянхишиг, П.Нямсүрэн"
+  venue: "ШУТИС, МХТС багш судлаачдын ЭШХ-ын эмхэтгэл, 2012,35-41"
+  members: [buyankhishig, nyamsuren]
+- year: 2012
+  type: local
+  title: "Мач-Зэндер модулятор"
+  authors: "З.Буянхишиг, Б.Цэрэнлхам, С.Батдалай"
+  venue: "Холбоо мэдээллийн өнөө ба ирээдүй-2012, БХИС, 2012,166-172"
+  members: [batdalai, buyankhishig]
+- year: 2012
+  type: local
+  title: "Мэдээлэл холбооны технологийн нэгдмэл сүлжээг бусад салбарт хөгжүүлэх чиг хандлага"
+  authors: "З.Буянхишиг"
+  venue: "ШУТИС, МХТС багш судлаачдын ЭШХ-ын эмхэтгэл, 2012,52"
+  members: [buyankhishig]
+- year: 2012
+  type: local
+  title: "Утасгүй үүлэн тооцоолол"
+  authors: "А.Мөнхбаяр, З.Буянхишиг, Т.Уранчимэг"
+  venue: "ШУТИС Эрдэм шинжилгээний бүтээлийн эмхэтгэл №6/129, 2012.09.15, х.166–170"
+  members: [buyankhishig, munkhbayar]
+- year: 2012
+  type: local
+  title: "Үүлэн тооцоолол түүнийг сургалтын орчинд хэрэглэх"
+  authors: "А.Мөнхбаяр, З.Буянхишиг, Т.Уранчимэг"
+  venue: "Холбоо, мэдээллийн технологийн өнөө ба ирээдүй ЭШХ-ын эмхэтгэл, 2012.02.15, х.133"
+  members: [buyankhishig, munkhbayar]
+- year: 2011
+  type: local
+  title: "FSO технология"
+  authors: "А.Мөнхбаяр, Ц.Ариунаа, Б.Цэрэнлхам"
+  venue: "Хүрэл тогоот 2011 ЭШХ-ын эмхэтгэл, 2011.10.05, х.44"
+  members: [munkhbayar]
+- year: 2011
+  type: intl
+  title: "In issue to the development of ICT in Mongolian health sector"
+  authors: "З.Буянхишиг"
+  venue: "Proceedings of International conference on knowledge based industry of ICKI-2011, 2011,p89"
+  members: [buyankhishig]
+- year: 2011
+  type: intl
+  title: "Research to introduce the IP Multimedia subsystem in Mongolia"
+  authors: "З.Буянхишиг"
+  venue: "Proceedings of International conference on knowledge based industry of ICKI-2011, 2011,p264"
+  members: [buyankhishig]
+- year: 2011
+  type: intl
+  title: "Some results on simulation of SDH multiplexer"
+  authors: "T. Batdorj, B. Sukh, and B. Zundui"
+  venue: "in Proc. Int. Conf. Knowledge-Based Industry (ICKI-2011), Korea, 2011"
+  members: [batdalai, buyankhishig]
+- year: 2011
+  type: intl
+  title: "To develop basic network of e-health in Mongolia"
+  authors: "З.Буянхишиг"
+  venue: "Development of technology and technique, 2011,p 28"
+  members: [buyankhishig]
+- year: 2011
+  type: book
+  title: "Гэрлэн долгионы холбооны үндэс"
+  authors: "З.Буянхишиг"
+  venue: "Ном хур хэвлэлийн газар , 2011,228"
+  members: [buyankhishig]
+- year: 2011
+  type: local
+  title: "Долгионы уртын нягтруулгатай системийн судалгааны чиглэл"
+  authors: "З.Буянхишиг"
+  venue: "ШУТИС, МХТС багш судлаачдын ЭШХ-ын эмхэтгэл, 2011,25"
+  members: [buyankhishig]
+- year: 2011
+  type: local
+  title: "Монгол улсад мобайл сургалтыг хөгжүүлэх асуудалд"
+  authors: "З.Буянхишиг"
+  venue: "Хүрэл тогоот-2011, 2011,29-31"
+  members: [buyankhishig]
+- year: 2011
+  type: local
+  title: "Ухаалаг үйлчилгээний хугацааны саатлыг тооцоолох алгоритм"
+  authors: "А.Мөнхбаяр, Т.Лхагвасүрэн"
+  venue: "Хүрэл тогоот 2011 ЭШХ-ын эмхэтгэл, 2011.10.05, х.42–46"
+  members: [munkhbayar]
+- year: 2010
+  type: local
+  title: "WDM-PON онцлог"
+  authors: "З.Буянхишиг"
+  venue: "ШУТИС, МХТС багш судлаачдын ЭШХ-ын эмхэтгэл, 2010,35-38"
+  members: [buyankhishig]
+- year: 2010
+  type: book
+  title: "Алгоритм ба програмчлал"
+  authors: "Г.Эрдэнэчимэг"
+  venue: "Сүхбаатар, 2010"
+  members: [erdenechimeg]
+- year: 2010
+  type: local
+  title: "Мэдээллийн технологийн аутсорсингийг ашиглан элсэлтийг нэмэгдүүлэх боломж"
+  authors: "Г.Эрдэнэчимэг"
+  venue: "Хүрэл тогоот-2010, Улаанбаатар, 2010, х.242–244"
+  members: [erdenechimeg]
+- year: 2010
+  type: local
+  title: "Мэдээлэл холбооны үндсэн сүлжээний дамжуулах чадамж"
+  authors: "З.Буянхишиг"
+  venue: "Хүрэл тогоот-2010, 2010,32-35"
+  members: [buyankhishig]
+- year: 2009
+  type: local
+  title: "DWDM сүлжээний топологи"
+  authors: "З.Буянхишиг, Н.Баатарсүрэн"
+  venue: "Билэг, 2009,21-23"
+  members: [buyankhishig]
+- year: 2009
+  type: intl
+  title: "To study Antenna tracking system for Broadband Portable Terminal"
+  authors: "З.Буянхишиг, Б.Цэрэнлхам"
+  venue: "Proceeding of International Conference on Information and Communications Technology, 2009,405-408"
+  members: [buyankhishig]
+- year: 2008
+  type: local
+  title: "WDM буюу долгионы уртын нягтруулга"
+  authors: "З.Буянхишиг"
+  venue: "Билэг, 2008,16-19"
+  members: [buyankhishig]
+- year: 2008
+  type: local
+  title: "Сүлжээний цахим дугаарлалт түүний онцлог"
+  authors: "З.Буянхишиг, Т.Лхагвасүрэн, Ц.Балжинням"
+  venue: "МХС компаний ЭШБХ, 2008,11-14"
+  members: [buyankhishig]
+- year: 2008
+  type: local
+  title: "Цахилгаан холбооны сүлжээний электрон дугаарлалтын (ENUM) зарим онцлог"
+  authors: "З.Буянхишиг, Ц.БАЛЖИННЯМ, Т.Лхагвасүрэн"
+  venue: "Мэдээлэл холбооны мэргэжлийн \"Билэг\" сэтгүүл,. 2008.-№7, 2008,30-35"
+  members: [buyankhishig]
+- year: 2007
+  type: intl
+  title: "An introduction to LabVIEW program"
+  authors: "З.Буянхишиг, D.Enkhzul, D.Tserendulam"
+  venue: "International Conference on Communications and Information Technology ICCIT 2007, 2007,p211"
+  members: [buyankhishig]
+- year: 2007
+  type: local
+  title: "LabVIEW програмыг судалгааны ажилд хэрэглэх нь"
+  authors: "З.Буянхишиг"
+  venue: "Шинжлэх ухаан технологийн ололт иргэний нисэхийн салбарт, 2007,31-34"
+  members: [buyankhishig]
+- year: 2007
+  type: local
+  title: "Дараа үеийн сүлжээ-NGN"
+  authors: "З.Буянхишиг"
+  venue: "Билэг, 2007,18-20"
+  members: [buyankhishig]
+- year: 2006
+  type: intl
+  title: "Developing E_Learning content"
+  authors: "З.Буянхишиг, Б.Дамдинсүрэн, Э.НАРАНТУЯА, Г.Хишигжаргал, Д.Энхзул"
+  venue: "ICEIC-UB 2006, 2006,181-184"
+  members: [buyankhishig]
+- year: 2006
+  type: local
+  title: "LabVIEW, түүний хэрэглээ"
+  authors: "З.Буянхишиг"
+  venue: "Мэдээлэл холбооны хөгжлийн чиг бодлого 2006, ШУТИС-ХМТС, 2006,23-30"
+  members: [buyankhishig]
+- year: 2006
+  type: intl
+  title: "Spectral analysis of Mongolian speech signal and its components"
+  authors: "З.Буянхишиг"
+  venue: "ICEIC- 2006, 2006,255-259"
+  members: [buyankhishig]
+- year: 2005
+  type: local
+  title: "LabVIEW програм, түүний хэрэглээ"
+  authors: "З.Буянхишиг"
+  venue: "Билэг, 2005,7-8"
+  members: [buyankhishig]
+- year: 2005
+  type: book
+  title: "ODFM системийн онол ба хэрэглээ"
+  authors: "З.Буянхишиг, Б.Отгонбаяр, А.Алтангэрэл"
+  venue: "2005"
+  members: [buyankhishig]
+- year: 2005
+  type: local
+  title: "Дөрөвдөгч үеийн утасгүй ба үүрэн холбооны OFDM системийн давтамж, хугацааны гажуудлыг үнэлэх"
+  authors: "З.Буянхишиг"
+  venue: "Билэг, 2005,18-20"
+  members: [buyankhishig]
+- year: 2005
+  type: local
+  title: "Радио холбооны холбогдолтой нэр томьёо"
+  authors: "З.Буянхишиг"
+  venue: "Билэг, 2005,19-20"
+  members: [buyankhishig]
+- year: 2004
+  type: local
+  title: "Монголын интернэтийн хөгжлийн тухай судалгааны зарим үр дүн"
+  authors: "З.Буянхишиг, Э.НАРАНТУЯА"
+  venue: "Билэг, 2004,28-29"
+  members: [buyankhishig]
+- year: 2004
+  type: local
+  title: "Мэдээлэл холбооны хот хоорондын ба орон нутгийн сүлжээний одоогийн байдал"
+  authors: "З.Буянхишиг"
+  venue: "Билэг, 2004,27-30"
+  members: [buyankhishig]
+- year: 2004
+  type: local
+  title: "Улаанбаатар хотын мэдээллийн сүлжээний өнөөгийн байдал"
+  authors: "З.Буянхишиг"
+  venue: "Холбоочин, 2004,6-8"
+  members: [buyankhishig]
+- year: 2004
+  type: local
+  title: "Утасгүй ба үүрэн холбооны OFDM системийн давтамж, хугацааны гажуудлыг үнэлэх"
+  authors: "З.Буянхишиг"
+  venue: "Холбоочин, 2004,19-21"
+  members: [buyankhishig]
+- year: 2004
+  type: local
+  title: "Өндөр хурдны дамжуулах суурь сүлжээ зохион байгуулах"
+  authors: "З.Буянхишиг"
+  venue: "Холбоочин, 2004,16-19"
+  members: [buyankhishig]
+- year: 2003
+  type: book
+  title: "Монгол улсын хөдөөгийн холбооны загвар ба хэрэгцээ"
+  authors: "З.Буянхишиг"
+  venue: "ТИС-ийн хэвлэлийн үйлдвэр, сургалтын төв, 2003,89"
+  members: [buyankhishig]
+- year: 2003
+  type: local
+  title: "Монгол улсын хөдөөгийн холбооны нуугдмал хэрэгцээг тодорхойлох аргачлал, хэрэгцээний функц"
+  authors: "З.Буянхишиг"
+  venue: "ШУТИС. ЭШБ, 2003,28-41"
+  members: [buyankhishig]
+- year: 2002
+  type: intl
+  title: "New model for rural telecommunication of Mongolia"
+  authors: "З.Буянхишиг, Б.СҮХБААТАР"
+  venue: "Proceedings of the International Conference on Electronics, Information & Communications, 2002,221-224"
+  members: [buyankhishig]
+- year: 2002
+  type: local
+  title: "WAP-ийн үйлчилгээ"
+  authors: "З.Буянхишиг"
+  venue: "Холбоочин, 2002,21-22"
+  members: [buyankhishig]
+- year: 2002
+  type: local
+  title: "Малчдын холбооны хэрэгцээг тооцоолох асуудал"
+  authors: "З.Буянхишиг"
+  venue: "Холбоочин, 2002,14-15"
+  members: [buyankhishig]
+- year: 2000
+  type: local
+  title: "CBT/TBT"
+  authors: "З.Буянхишиг, Ж.Жавзансүрэн"
+  venue: "МУТИС Эрдэм шинжилгээний бичиг, 2000,5-40"
+  members: [buyankhishig]
+- year: 2000
+  type: book
+  title: "Радио холбооны тоон системийн үндэс"
+  authors: "З.Буянхишиг, Б.Дамдинсүрэн, Н.Оюун, Б.Отгонбаяр"
+  venue: "МУТИС-ийн хэвлэлийн газар ISBN 99929-3-008-X, 2000,258"
+  members: [buyankhishig]

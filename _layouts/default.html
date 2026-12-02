@@ -1,0 +1,24 @@
+{%- assign T = site.data.i18n -%}{%- assign L = page.lang -%}
+{%- if L == 'en' -%}{%- assign home = '/en/' -%}{%- assign other = page.url | remove_first: '/en' -%}{%- else -%}{%- assign home = '/' -%}{%- assign other = page.url | prepend: '/en' -%}{%- endif -%}
+<!doctype html>
+<html lang="{{ L }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% if page.key != 'home' %}{{ T.nav[page.key][L] }} · {% endif %}{{ T.brand[L] }}</title>
+<meta name="description" content="{{ T.lead[L] }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+<link rel="alternate" hreflang="{% if L == 'en' %}mn{% else %}en{% endif %}" href="{{ other | absolute_url }}">
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <a class="brand" href="{{ home | relative_url }}"><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14" fill="var(--blue)"/><circle cx="15" cy="17" r="3" fill="#fff"/><path d="M9 11a8.5 8.5 0 0 1 12 0M6 8a13 13 0 0 1 18 0" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg>{{ T.brand[L] }}</a>
+  <nav>{% for k in site.data.pages %}<a href="{{ home | append: k.path | relative_url }}"{% if k.key == page.key %} aria-current="page"{% endif %}>{{ T.nav[k.key][L] }}</a>{% endfor %}</nav>
+  <a class="lang" href="{{ other | relative_url }}" hreflang="{% if L == 'en' %}mn{% else %}en{% endif %}">{% if L == 'en' %}MN{% else %}EN{% endif %}</a>
+</div></header>
+<main>{{ content }}</main>
+<footer class="band"><div class="wrap"><span>© {{ site.time | date: '%Y' }} {{ T.footer[L] }}</span><a href="mailto:batdalai@must.edu.mn">batdalai@must.edu.mn</a></div></footer>
+</body>
+</html>

@@ -1,0 +1,8 @@
+- name: {mn: LoRa/LoRaWAN ба утасгүй мэдрэгчийн сүлжээ, en: LoRa/LoRaWAN and wireless sensor networks}
+  text: {mn: "Бага чадлын холын зайн сүлжээ, gateway mesh, LoRa mesh чиглүүлэлт, газрын гадаргад тохирсон path loss загвар.", en: "Low-power wide-area networks, gateway mesh, LoRa mesh routing and terrain-aware path-loss models."}
+- name: {mn: "Энерги хураагч, өөрийн тэжээлтэй IoT", en: Energy harvesting and self-powered IoT}
+  text: {mn: "Чичиргээний пьезоэлектрик хураагч, батарейгүй буюу урт хугацаанд ажиллах мэдрэгч зангилаа. Төмөр зам, дулааны сүлжээ, тал хээрийн хяналт.", en: "Piezoelectric vibration harvesters and long-life sensor nodes for railway, district heating and steppe monitoring."}
+- name: {mn: Оптик ба чөлөөт орон зайн оптик холбоо, en: Optical and free-space optical communication}
+  text: {mn: "FSO, OAM shift keying, бүрэн оптик дохио боловсруулалт, WDM/PON ба уян хатан оптик сүлжээ.", en: "FSO, OAM shift keying, all-optical signal processing, WDM/PON and flexible optical networks."}
+- name: {mn: "Хиймэл оюун, өгөгдөл ба цахим сургалт", en: "AI, data and e-learning"}
+  text: {mn: "Мэдрэгчийн өгөгдлийн аномали илрүүлэлт, компьютерийн загварчлал, цахим тест, онлайн сургалтын технологи.", en: "Anomaly detection on sensor data, computer modelling, e-testing and online learning technology."}
