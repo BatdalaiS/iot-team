@@ -8,6 +8,8 @@ permalink: /research/wildfire/
 
 # Хээрийн түймрийг эрт илрүүлэх LoRaWAN систем
 
+<iframe class="explainer" src="https://www.youtube-nocookie.com/embed/RVx8hz8vBhA" title="Хээрийн түймрийг эрт илрүүлэх систем — танилцуулга" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
+
 **Төлөв:** Туршилтын (pilot) төсөл. Хугацаа 2027–2029. Програм хангамжийн 26 ажлаас 23 нь дууссан (2026 оны 10-р сарын байдлаар).<br>
 **Хэрэгжүүлэгч:** ШУТИС, Мэдээлэл, холбооны технологийн сургууль
 

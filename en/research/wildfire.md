@@ -8,6 +8,8 @@ permalink: /en/research/wildfire/
 
 # LoRaWAN Early Detection System for Steppe Fires
 
+<iframe class="explainer" src="https://www.youtube-nocookie.com/embed/U6IcLyguiIU" title="Wildfire early detection system — explainer" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
+
 **Status:** Pilot project, 2027–2029. 23 of 26 software tasks complete (as of October 2026).<br>
 **Lead institution:** MUST, School of Information and Communication Technology
 
