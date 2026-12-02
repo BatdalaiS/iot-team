@@ -1,7 +1,7 @@
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1324);--ink:light-dark(#0d1b33,#e9eef8);--mute:light-dark(#4d5b73,#a6b3c9);--blue:#2d3a8f;--blue2:light-dark(#eceefa,#161f4d);--link:light-dark(#2d3a8f,#9aa8f0);--line:light-dark(#d9e1ee,#22355a);--card:light-dark(#f6f8fc,#0f1d36);--red:#d9232b;--yellow:#f5b800}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Manrope,Inter,sans-serif;letter-spacing:-.02em;line-height:1.15;margin:0 0 .5em}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,"IBM Plex Sans",sans-serif;letter-spacing:-.02em;line-height:1.15;margin:0 0 .5em}
 h1{font-size:clamp(32px,5vw,52px);font-weight:800}
 h2{font-size:clamp(26px,3vw,34px);font-weight:800}
 h3{font-size:19px;font-weight:700}
@@ -12,7 +12,7 @@ img{max-width:100%}
 header.band{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-block:10px}
 header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px}
 .brand{text-decoration:none;display:flex;gap:10px;align-items:center;margin-right:auto}
-.brand{color:var(--link);display:grid!important;grid-template-columns:auto auto;column-gap:10px;align-items:center}.mark{width:34px;height:34px;grid-row:span 2}.word{font:800 24px Manrope,sans-serif;letter-spacing:-.02em}.word b{color:var(--red)}.brand small{margin-top:-4px;font:600 10px Inter,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--mute)}
+.brand{color:var(--link);display:grid!important;grid-template-columns:auto auto;column-gap:10px;align-items:center}.mark{width:34px;height:34px;grid-row:span 2}.word{font:800 24px Montserrat,sans-serif;letter-spacing:-.02em}.word b{color:var(--red)}.brand small{margin-top:-4px;font:600 10px "IBM Plex Sans",sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--mute)}
 nav{display:flex;flex-wrap:wrap;gap:2px}
 nav a{text-decoration:none;padding:8px 10px;border-radius:6px;font-weight:500;font-size:15px}
 nav a:hover{background:var(--blue2)}
@@ -22,7 +22,7 @@ nav a[aria-current=page]{background:var(--blue);color:#fff}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 48px;align-items:end}
 .hero p{font-size:18px;max-width:60ch;color:#dbe6f7;margin:0 0 8px}
 .figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(7em,1fr));gap:16px}
-.figs b{display:block;font:800 clamp(32px,4vw,44px) Manrope,sans-serif;line-height:1}
+.figs b{display:block;font:800 clamp(32px,4vw,44px) Montserrat,sans-serif;line-height:1}
 .figs span{font-size:14px;color:#dbe6f7}
 .scene{height:clamp(200px,28vw,340px);margin:32px calc(-1*max(5vw,16px)) 0}
 .scene svg{display:block;width:100%;height:100%}
@@ -37,12 +37,12 @@ nav a[aria-current=page]{background:var(--blue);color:#fff}
 .proj p{margin:0}
 .st{font-size:14px;color:var(--mute)}
 .person{display:grid;grid-template-columns:88px minmax(0,1fr);gap:16px}
-.av{width:88px;height:88px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font:800 26px Manrope,sans-serif;object-fit:cover}
+.av{width:88px;height:88px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font:800 26px Montserrat,sans-serif;object-fit:cover}
 .role{font-weight:600;color:var(--link)}
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px;align-items:center}
-.filters button,.filters select{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:20px;padding:8px 14px;font:500 14px Inter,sans-serif;cursor:pointer;min-height:40px}
+.filters button,.filters select{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:20px;padding:8px 14px;font:500 14px "IBM Plex Sans",sans-serif;cursor:pointer;min-height:40px}
 .filters button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
-.year{font:800 22px Manrope,sans-serif;color:var(--link);margin:24px 0 4px}
+.year{font:800 22px Montserrat,sans-serif;color:var(--link);margin:24px 0 4px}
 .pubs{list-style:none;padding:0;margin:0}
 .pubs li{padding:10px 0;border-top:1px solid var(--line)}
 .pubs em{font-style:normal;font-weight:600}
