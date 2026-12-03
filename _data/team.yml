@@ -17,6 +17,7 @@
   name: {mn: А.Мөнхбаяр, en: Munkhbayar Adiya}
   degree: Ph.D
   initials: АМ
+  photo: munkhbayar.jpg
   role: {mn: "Судлаач, дэд профессор", en: "Researcher, Associate Professor"}
   bio:
     mn: "2020 онд Токушимагийн их сургуульд систем инновацийн инженерчлэлээр доктор хамгаалсан. 2011 оноос ШУТИС-МХТС-д ажиллаж байна. Чөлөөт орон зайн оптик холбоо, OAM shift keying, оптик долгион хөтлөгч хэлхээг судалдаг."
@@ -37,6 +38,7 @@
   name: {mn: П.Нямсүрэн, en: Nyamsuren P.}
   degree: Ph.D
   initials: ПН
+  photo: nyamsuren.jpg
   role: {mn: Судлаач, en: Researcher}
 - id: buyankhishig
   orcid: "0000-0001-8648-5608"
