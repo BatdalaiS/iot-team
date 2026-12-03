@@ -1,6 +1,10 @@
 ---
-title: Төмөр замын газартай ачааны галт тэрэгний чичиргээний энерги хураагчийн судалгааны гэрээ байгууллаа
-title_en: Research contract signed with the Railway Authority on freight-train vibration energy harvesting
+title: >-
+  Төмөр замын газартай ачааны галт тэрэгний чичиргээний энерги хураагчийн
+  судалгааны гэрээ байгууллаа
+title_en: >-
+  Research contract signed with the Railway Authority on freight-train vibration
+  energy harvesting
 date: 2026-12-03
 link: /research/freight-harvester/
 body_en: >-
@@ -14,10 +18,9 @@ body_en: >-
   Intelligent Transport Systems (2026), the team will analyse the vibration
   spectra of loaded and empty trains, build a wider-bandwidth FEM model with
   coupled electromechanical simulation, evaluate multi-axis harvesting and
-  adaptive frequency tuning, and deliver a power budget and design
-  specification for self-powered IoT monitoring nodes. The work runs for
-  28 days from signing.
+  adaptive frequency tuning, and deliver a power budget and design specification
+  for self-powered IoT monitoring nodes. The work runs for 28 days from signing.
 ---
 MonIoTR баг Төмөр замын газартай "Ачааны галт тэрэг замд аялах явцад үүсэх чичиргээний зонхилох давтамжийг тодорхойлж, галт тэрэгний хөдөлгөөний аюулгүй байдлын бичил мэдрэгч системүүдийг тэжээх боломжийн туршилт, төсөл боловсруулах" судалгааны ажлын гэрээ байгууллаа.
 
-IET Intelligent Transport Systems (2026)-д хэвлэгдсэн хоёр резонанстай пьезоэлектрик хураагчийн үр дүнд тулгуурлан ачаатай ба ачаагүй галт тэрэгний чичиргээний спектрийг шинжилж, давтамжийн мужийг өргөсгөсөн FEM загвар, цахилгаан-механик хосолсон симуляц хийж, олон тэнхлэгийн хураалт ба давтамжийн дасан зохицох тохируулгыг үнэлнэ. Үр дүнд нь өөрөө тэжээгддэг IoT хяналтын зангилааны чадлын тооцоо, техникийн тодорхойлолтыг боловсруулна. Ажил гэрээ байгуулснаас хойш 28 хоног үргэлжилнэ.
+IET Intelligent Transport Systems (2026)-д хэвлэгдсэн хоёр резонанстай пьезоэлектрик хураагчийн үр дүнд тулгуурлан ачаатай ба ачаагүй галт тэрэгний чичиргээний спектрийг шинжилж, давтамжийн мужийг өргөсгөсөн FEM загвар, цахилгаан-механик хосолсон симуляц хийж, олон тэнхлэгийн хураалт ба давтамжийн дасан зохицох тохируулгыг үнэлнэ. Үр дүнд нь өөрөө тэжээгддэг IoT хяналтын зангилааны чадлын тооцоо, техникийн тодорхойлолтыг боловсруулна. Ажил гэрээ байгуулснаас хойш 56 хоног үргэлжилнэ.
