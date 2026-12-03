@@ -83,3 +83,50 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 .admin-steps li{margin-bottom:.6em}
 .btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font-weight:600;padding:12px 20px;border-radius:8px;margin:8px 0 20px}
 footer .admin{color:var(--mute)}
+
+/* UI polish (design thread, 2026-12-03) */
+/* inner pages: tinted title band so every page opens with the brand colour */
+main>.band:first-child:not(.hero)>.wrap>h2:first-child{font-size:clamp(32px,4.4vw,48px);background:var(--blue2);box-shadow:0 0 0 100vmax var(--blue2);clip-path:inset(-100vmax -100vmax 0);padding-bottom:clamp(24px,3vw,36px);margin-bottom:clamp(28px,4vw,44px)}
+main>.band:first-child:not(.hero)>.wrap>h2:first-child::after{content:"";display:block;width:56px;height:5px;margin-top:14px;border-radius:3px;background:linear-gradient(90deg,var(--blue) 0 33%,var(--red) 0 66%,var(--yellow) 0)}
+/* hero figures in one row with fine dividers */
+.hero .wrap{align-items:center}
+.scene{margin-top:0}
+.figs{grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid rgb(255 255 255/.25)}
+.figs>div{padding:16px 12px 4px 0}
+.figs>div+div{padding-left:14px;border-left:1px solid rgb(255 255 255/.25)}
+.figs b{color:#fff}
+.figs>div:last-child b{color:var(--yellow)}
+@media(max-width:600px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.figs>div:nth-child(3){padding-left:0;border-left:0}}
+/* research areas: four across, icon chips */
+.areas{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.area .ico{width:44px;height:44px;padding:9px;border-radius:12px;background:var(--blue);fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:14px}
+.area:nth-child(4n+2) .ico{background:var(--red)}
+.area:nth-child(4n+3) .ico{background:#1f7a8c}
+.area:nth-child(4n+4) .ico{background:var(--yellow);stroke:#1a1a2e}
+.card{border-radius:14px;padding:22px}
+.card:hover{box-shadow:0 10px 28px rgb(20 30 80/.10);border-color:color-mix(in srgb,var(--blue) 30%,var(--line))}
+/* projects: status as a pill, clean title links */
+.proj{padding-block:26px}
+.proj h3 a{text-decoration:none}
+.proj h3 a:hover{text-decoration:underline}
+.st{display:inline-block;margin-top:6px;padding:2px 10px;border-radius:20px;background:var(--blue2);color:var(--link);font-weight:600;font-size:13px}
+/* team: two wide columns, cards hug their content */
+.person{align-self:start}
+main .grid:has(.person){grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));align-items:start}
+.person{grid-template-columns:96px minmax(0,1fr);gap:20px;padding:24px}
+.person .av{width:96px;height:96px;box-shadow:0 0 0 4px var(--bg),0 0 0 6px color-mix(in srgb,var(--blue) 35%,transparent)}
+.person h3{font-size:21px}
+.person p a{color:var(--link);font-weight:500}
+@media(max-width:600px){.person{grid-template-columns:64px minmax(0,1fr);gap:14px;padding:18px}.person .av{width:64px;height:64px}}
+/* publications: year in a left rail on wide screens */
+@media(min-width:900px){.yg{display:grid;grid-template-columns:110px minmax(0,1fr);gap:24px;border-top:1px solid var(--line);padding-top:6px;margin-top:18px}.yg .year{margin:8px 0 0;position:sticky;top:84px;align-self:start}.yg .pubs li:first-child{border-top:0}}
+.pubs li{padding:12px 0}
+.pubs em{color:var(--ink)}
+/* header: active tab as underline-free pill, crisper language button */
+nav a[aria-current=page]{box-shadow:inset 0 -3px 0 var(--yellow)}
+.lang{background:var(--blue2);border-color:transparent;color:var(--link)}
+.lang:hover{background:var(--blue);color:#fff}
+/* footer as a solid brand band */
+footer.band{background:var(--blue);color:#d7dcf5;border-top:0;margin-top:clamp(24px,4vw,48px)}
+footer.band a,footer .admin{color:#fff}
+@media(max-width:600px){header nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-4px}nav a{white-space:nowrap}.person{grid-template-columns:minmax(0,1fr)}}

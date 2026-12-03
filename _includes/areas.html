@@ -1,1 +1,6 @@
-<div class="grid">{% for a in site.data.areas %}<div class="card"><h3>{{ a.name[page.lang] }}</h3><p>{{ a.text[page.lang] }}</p></div>{% endfor %}</div>
+{%- capture i1 %}<path d="M12 20v-7M8.5 9.5a5 5 0 0 1 7 0M5.5 6.5a9 9 0 0 1 13 0"/><circle cx="12" cy="13" r="1.6"/>{% endcapture -%}
+{%- capture i2 %}<path d="M13 3 5 13.5h6L10 21l8-10.5h-6z"/>{% endcapture -%}
+{%- capture i3 %}<circle cx="5" cy="12" r="2.2"/><path d="M8 12h13M8 9l13-3M8 15l13 3"/>{% endcapture -%}
+{%- capture i4 %}<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4M10 10h4v4h-4z"/>{% endcapture -%}
+{%- assign icons = i1 | append: '|' | append: i2 | append: '|' | append: i3 | append: '|' | append: i4 | split: '|' -%}
+<div class="grid areas">{% for a in site.data.areas %}{% assign k = forloop.index0 | modulo: 4 %}<div class="card area"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true">{{ icons[k] }}</svg><h3>{{ a.name[page.lang] }}</h3><p>{{ a.text[page.lang] }}</p></div>{% endfor %}</div>
