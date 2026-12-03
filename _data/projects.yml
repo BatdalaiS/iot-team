@@ -7,7 +7,8 @@
   match: [wildfire, Wildfire, түймр]   # гарчигт нь эдгээр үг орсон бүтээлүүд төслийн хуудсанд гарна
 - page: research/freight-harvester/
   name: {mn: Ачааны галт тэрэгний хяналтын энерги хураагч, en: Energy harvester for freight train monitoring}
-  status: {mn: "Хэвлэгдсэн, дараагийн шат", en: "Published, next phase"}
+  status: {mn: "Хэрэгжиж буй (Төмөр замын газрын захиалгаар)", en: "Active (commissioned by the Railway Authority)"}
+  funding: {mn: "Төмөр замын газрын захиалгат судалгааны ажил, 2026 оны 12-р сард гэрээ байгуулсан, хугацаа 28 хоног. Ачаатай ба ачаагүй ачааны галт тэрэгний чичиргээний зонхилох давтамжийг тодорхойлж, давтамжийн мужийг өргөсгөсөн хураагчийн FEM загвар, цахилгаан-механик хосолсон симуляц, олон тэнхлэгийн хураалт ба давтамжийн дасан зохицох тохируулгыг судалж, галт тэрэгний аюулгүй байдлын бичил мэдрэгч (IoT) зангилааг тэжээх төслийн техникийн тодорхойлолт боловсруулна.", en: "Research commissioned by the Railway Authority of Mongolia; contract signed December 2026, 28-day term. The work identifies the dominant vibration frequencies of loaded and empty freight trains, builds a wider-bandwidth harvester FEM model with coupled electromechanical simulation, evaluates multi-axis harvesting and adaptive frequency tuning, and delivers a design specification for powering train-safety IoT micro-sensor nodes."}
   text: {mn: "Монголын төмөр замын ачааны вагонд хийсэн хурдатгалын хээрийн хэмжилтэд үндэслэн 138 Hz (ачаагүй) ба 198 Hz (ачаатай) хоёр резонанстай пьезоэлектрик консол хураагч. COMSOL FEM-ээр баталгаажуулж, IET Intelligent Transport Systems (2026)-д хэвлэгдсэн.", en: "A dual-resonance piezoelectric cantilever (138 Hz empty, 198 Hz loaded) designed from field accelerometer data on Mongolian freight wagons. Validated with COMSOL FEM and published in IET Intelligent Transport Systems (2026)."}
   tags: [Piezoelectric, COMSOL, Railway]
   members: [batdalai, buyankhishig, nyamsuren]
