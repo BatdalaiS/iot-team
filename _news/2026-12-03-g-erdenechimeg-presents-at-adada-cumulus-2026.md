@@ -2,7 +2,6 @@
 title: Г.Эрдэнэчимэг ADADA + Cumulus 2026 олон улсын хуралд илтгэл тавилаа
 title_en: G. Erdenechimeg presents at ADADA + Cumulus 2026
 date: 2026-12-03
-image: /assets/img/news/937173321_1149324877742148_6029223595785977886_n.jpg
 body_en: >-
   Our researcher Gansukh Erdenechimeg took part in **ADADA + Cumulus 2026**, the
   24th International Conference for Asia Digital Art and Design, held 29
