@@ -1,5 +1,6 @@
 {%- assign T = site.data.i18n -%}{%- assign L = page.lang -%}
 <section class="band"><div class="wrap"><h2>{{ T.pubs_h[L] }}</h2>
+<p><a class="more" href="{{ '/assets/publications.bib' | relative_url }}" download>{{ T.bibtex[L] }} ↓</a></p>
 <div class="filters" id="filters">
   <button type="button" data-type="all" aria-pressed="true">{{ T.all[L] }} ({{ site.data.publications.size }})</button>
   {%- for t in T.types %}{% assign n = site.data.publications | where: 'type', t[0] %}

@@ -1,0 +1,9 @@
+# Лаборатори, тоног төхөөрөмж, програм хангамж. Шинэ мөр нэмэхэд доорх нэг блокийг хуулна.
+- name: {mn: "LoRaWAN төхөөрөмж ба гарц", en: "LoRaWAN devices and gateways"}
+  text: {mn: "RAK3172, RAK4631 мэдрэгч зангилаа, ChirpStack сервер, 4G/Starlink холболттой гарцын mesh.", en: "RAK3172 and RAK4631 sensor nodes, ChirpStack network server, gateway mesh with 4G/Starlink backhaul."}
+- name: {mn: "IoT платформ", en: "IoT platform"}
+  text: {mn: "ThingsBoard хяналтын самбар, Cayenne LPP өгөгдлийн формат.", en: "ThingsBoard dashboards and Cayenne LPP payloads."}
+- name: {mn: "Загварчлал ба симуляц", en: "Modelling and simulation"}
+  text: {mn: "COMSOL Multiphysics (FEM), OMNeT++/FLoRa, NS-3 сүлжээний симуляц.", en: "COMSOL Multiphysics (FEM), OMNeT++/FLoRa and NS-3 network simulation."}
+- name: {mn: "Хээрийн хэмжилт", en: "Field measurement"}
+  text: {mn: "Ачааны вагон дээрх хурдатгал мэдрэгчийн хэмжилт, тал хээрийн туршилтын байршуулалт.", en: "Accelerometer measurements on freight wagons and pilot deployments on the steppe."}

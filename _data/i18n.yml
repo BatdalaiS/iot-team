@@ -6,6 +6,7 @@ nav:
   news: {mn: Мэдээ, en: News}
   contact: {mn: Холбоо барих, en: Contact}
   admin: {mn: Админ, en: Admin}
+  join: {mn: Бидэнтэй нэгдэх, en: Join us}
 brand: {mn: "MonIoTR · IoT судалгааны баг", en: "MonIoTR · IoT Research Team"}
 tagline: {mn: Connected Research Lab, en: Connected Research Lab}
 unit: {mn: "Мэдээлэл, Холбооны Технологийн Сургууль · ШУТИС", en: "School of Information and Communication Technology · MUST"}
@@ -41,3 +42,22 @@ students_t: {mn: "LoRaWAN, embedded систем, оптик холбооны ч
 partners: {mn: Түншүүдэд, en: For partners}
 partners_t: {mn: "Төмөр зам, дулааны сүлжээ, хүнс хадгалалт, байгаль орчны хяналтын байгууллагуудтай хамтарч туршилтын систем байршуулахад бэлэн.", en: "We are ready to run pilot deployments with rail, district heating, cold-storage and environmental monitoring organisations."}
 footer: {mn: "MonIoTR, IoT судалгааны баг, ШУТИС-МХТС", en: "MonIoTR, IoT Research Team, MUST School of ICT"}
+skip: {mn: Үндсэн агуулга руу үсрэх, en: Skip to main content}
+profile: {mn: Профайл, en: Profile}
+member_pubs: {mn: Бүтээлүүд, en: Publications}
+member_projects: {mn: Оролцож буй төслүүд, en: Projects}
+proj_members: {mn: Гишүүд, en: Team}
+proj_pubs: {mn: Холбогдох бүтээл, en: Related publications}
+proj_funding: {mn: Санхүүжилт, en: Funding}
+facilities_h: {mn: "Лаборатори, тоног төхөөрөмж", en: "Lab and equipment"}
+partners_h: {mn: Түнш байгууллагууд, en: Partners}
+students_h: {mn: "Оюутнууд, төгсөгчид", en: "Students and alumni"}
+now_at: {mn: "Одоо", en: "Now at"}
+bibtex: {mn: "Бүх бүтээлийг BibTeX-ээр татах", en: "Download all as BibTeX"}
+award: {mn: Шагнал, en: Award}
+join_lead: {mn: "Бид IoT, LoRaWAN, энерги хураалт, оптик холбооны чиглэлээр бакалавр, магистр, докторын судалгаа хийх оюутнуудыг урьж байна. Багтай хамт хээрийн туршилт хийж, бодит төхөөрөмж дээр ажиллаж, олон улсын хуралд илтгэл тавих боломжтой.", en: "We welcome bachelor, master and Ph.D students in IoT, LoRaWAN, energy harvesting and optical communication. You will work on real hardware, join field trials and present at international conferences."}
+topics_h: {mn: Нээлттэй сэдвүүд, en: Open topics}
+how_h: {mn: Хэрхэн хандах вэ, en: How to apply}
+how_t: {mn: "Сонирхсон сэдэв, товч танилцуулга (CV), дүнгийн хуудсаа batdalai@must.edu.mn хаягаар илгээнэ үү. Өөрийн санаатай сэдвээр ч хандаж болно.", en: "Email batdalai@must.edu.mn with the topic you are interested in, a short CV and your transcript. Your own topic ideas are welcome too."}
+join_more: {mn: "Нээлттэй сэдвүүдийг үзэх", en: "See open topics"}
+levels: {bsc: {mn: Бакалавр, en: BSc}, msc: {mn: Магистр, en: MSc}, phd: {mn: Доктор, en: PhD}}

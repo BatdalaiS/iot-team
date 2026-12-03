@@ -6,5 +6,5 @@
     <dt>{{ T.address[L] }}</dt><dd>{{ T.address_v[L] }}</dd></dl>
     <iframe class="map" title="{{ T.address[L] }}" loading="lazy" src="https://maps.google.com/maps?q=MUST+School+of+Information+and+Communication+Technology+Ulaanbaatar&output=embed"></iframe>
   </div>
-  <div class="grid" style="grid-template-columns:minmax(0,1fr);align-content:start"><div class="card"><h3>{{ T.students[L] }}</h3><p>{{ T.students_t[L] }}</p></div><div class="card"><h3>{{ T.partners[L] }}</h3><p>{{ T.partners_t[L] }}</p></div></div>
+  <div class="grid" style="grid-template-columns:minmax(0,1fr);align-content:start"><div class="card"><h3>{{ T.students[L] }}</h3><p>{{ T.students_t[L] }}</p><a class="more" href="{% if L == 'en' %}{{ '/en/join/' | relative_url }}{% else %}{{ '/join/' | relative_url }}{% endif %}">{{ T.join_more[L] }} →</a></div><div class="card"><h3>{{ T.partners[L] }}</h3><p>{{ T.partners_t[L] }}</p></div></div>
 </div></div></section>

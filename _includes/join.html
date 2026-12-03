@@ -1,0 +1,6 @@
+{%- assign T = site.data.i18n -%}{%- assign L = page.lang -%}
+<section class="band"><div class="wrap"><h2>{{ T.nav.join[L] }}</h2><p style="font-size:18px;max-width:70ch">{{ T.join_lead[L] }}</p>
+<h2 id="topics">{{ T.topics_h[L] }}</h2><div class="grid">{% for t in site.data.topics %}<div class="card"><h3>{{ t.title[L] }}</h3><p>{{ t.text[L] }}</p>{% for l in t.level %}<span class="tag">{{ T.levels[l][L] }}</span>{% endfor %}</div>{% endfor %}</div>
+<h2>{{ T.how_h[L] }}</h2><p style="max-width:70ch">{{ T.how_t[L] }}</p>
+<a class="btn" href="mailto:batdalai@must.edu.mn">batdalai@must.edu.mn</a>
+</div></section>

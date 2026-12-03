@@ -1,0 +1,13 @@
+---
+layout: null
+sitemap: false
+---
+{% for p in site.data.publications %}{% assign k = p.authors | split: ' ' | first | remove: ',' | remove: '.' | append: p.year | append: '_' | append: forloop.index %}{% if p.type == 'journal' %}@article{% elsif p.type == 'book' %}@book{% else %}@inproceedings{% endif %}{ {{- k }},
+  title = { {{- p.title -}} },
+  author = { {{- p.authors | replace: ', and ', ' and ' | replace: ', ', ' and ' -}} },
+  year = { {{- p.year -}} },
+  note = { {{- p.venue -}} },{% if p.doi %}
+  doi = { {{- p.doi -}} },{% endif %}
+}
+
+{% endfor %}

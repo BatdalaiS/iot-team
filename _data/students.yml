@@ -1,0 +1,9 @@
+# Оюутнууд ба төгсөгчид. status: current (одоо) | alumni (төгссөн). now: одоо хаана ажилладаг (төгсөгчид).
+# Жишээ (# тэмдгийг арилгаад засна):
+# - name: {mn: Б.Болд, en: Bold B.}
+#   degree: {mn: Магистр, en: MSc}
+#   year: 2025
+#   topic: {mn: "LoRa mesh чиглүүлэлт", en: "LoRa mesh routing"}
+#   status: alumni
+#   now: {mn: "Юнител ХХК", en: "Unitel LLC"}
+[]

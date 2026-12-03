@@ -1,12 +1,17 @@
-{%- assign T = site.data.i18n -%}{%- assign L = page.lang -%}
+{%- assign T = site.data.i18n -%}{%- assign L = page.lang -%}{%- if L == 'en' %}{% assign base = '/en/' %}{% else %}{% assign base = '/' %}{% endif -%}
 <section class="band"><div class="wrap"><h2>{{ T.team_h[L] }}</h2><div class="grid">
 {%- for m in site.data.team %}
 <div class="card person" id="{{ m.id }}">
   {% if m.photo %}<img class="av" src="{{ '/assets/img/' | append: m.photo | relative_url }}" alt="{{ m.name[L] }}">{% else %}<div class="av" aria-hidden="true">{{ m.initials }}</div>{% endif %}
-  <div><h3 style="margin-bottom:2px">{{ m.name[L] }}, {{ m.degree }}</h3><div class="role">{{ m.role[L] }}</div>
-  <p>{% if m.bio %}{{ m.bio[L] }}{% else %}{{ T.cv_wait[L] }}{% endif %}</p>
+  <div><h3 style="margin-bottom:2px"><a href="{{ base | append: 'team/' | append: m.id | append: '/' | relative_url }}">{{ m.name[L] }}, {{ m.degree }}</a></h3><div class="role">{{ m.role[L] }}</div>
+  <p>{% if m.bio %}{{ m.bio[L] | truncatewords: 30 }}{% else %}{{ T.cv_wait[L] }}{% endif %}</p>
   {% for t in m.tags %}<span class="tag">{{ t }}</span>{% endfor %}
-  {% if m.email %}<p><a href="mailto:{{ m.email }}">{{ m.email }}</a></p>{% endif %}</div>
+  {% if m.email %}<p><a href="mailto:{{ m.email }}">{{ m.email }}</a></p>{% endif %}
+  {% include links.html m=m %}</div>
 </div>
 {%- endfor %}
-</div></div></section>
+</div>
+{%- if site.data.students.size > 0 %}
+<h2>{{ T.students_h[L] }}</h2><ul class="pubs">{% assign st = site.data.students | sort: 'year' | reverse %}{% for s in st %}<li><em>{{ s.name[L] }}</em>, {{ s.degree[L] }} {{ s.year }}<br><small>{{ s.topic[L] }}{% if s.now %} · {{ T.now_at[L] }}: {{ s.now[L] }}{% endif %}</small></li>{% endfor %}</ul>
+{%- endif %}
+</div></section>

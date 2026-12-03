@@ -1,5 +1,7 @@
+# Заавал биш холбоос: orcid: 0000-..., scholar: Google Scholar user id, researchgate: профайлын нэр
 # Гишүүн нэмэх: доорх нэг блокийг хуулж засна. photo: assets/img/ доторх файл (байхгүй бол initials харагдана)
 - id: batdalai
+  orcid: "0000-0003-1694-0120"
   name: {mn: С.Батдалай, en: Batdalai Sukh}
   degree: Ph.D
   initials: СБ
@@ -11,6 +13,7 @@
   tags: [LoRaWAN, Energy harvesting, Optical networks]
   email: batdalai@must.edu.mn
 - id: munkhbayar
+  orcid: "0000-0001-8195-5949"
   name: {mn: А.Мөнхбаяр, en: Munkhbayar Adiya}
   degree: Ph.D
   initials: АМ
@@ -36,6 +39,7 @@
   initials: ПН
   role: {mn: Судлаач, en: Researcher}
 - id: buyankhishig
+  orcid: "0000-0001-8648-5608"
   name: {mn: З.Буянхишиг, en: Buyankhishig Zundui}
   degree: Ph.D
   initials: ЗБ

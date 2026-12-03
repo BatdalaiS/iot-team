@@ -3,4 +3,5 @@
 - {key: research, path: "research/"}
 - {key: publications, path: "publications/"}
 - {key: news, path: "news/"}
+- {key: join, path: "join/"}
 - {key: contact, path: "contact/"}

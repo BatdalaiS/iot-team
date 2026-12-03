@@ -1,1 +1,2 @@
-<li data-type="{{ include.p.type }}" data-members="{{ include.p.members | join: ' ' }}"><em>{{ include.p.title }}</em><br><small>{{ include.p.authors }}. {{ include.p.venue }}</small></li>
+{%- assign p = include.p -%}
+<li data-type="{{ p.type }}" data-members="{{ p.members | join: ' ' }}"><em>{{ p.title }}</em>{% if p.award %} <span class="badge">★ {{ p.award[page.lang] }}</span>{% endif %}<br><small>{{ p.authors }}. {{ p.venue }}</small>{% if p.doi or p.pdf or p.code %} <span class="plinks">{% if p.doi %}<a href="https://doi.org/{{ p.doi }}">DOI</a>{% endif %}{% if p.pdf %}<a href="{% if p.pdf contains '://' %}{{ p.pdf }}{% else %}{{ p.pdf | relative_url }}{% endif %}">PDF</a>{% endif %}{% if p.code %}<a href="{{ p.code }}">Code</a>{% endif %}</span>{% endif %}</li>

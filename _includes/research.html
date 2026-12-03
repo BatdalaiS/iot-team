@@ -1,3 +1,5 @@
 {%- assign T = site.data.i18n -%}{%- assign L = page.lang -%}
 <section class="band"><div class="wrap"><h2>{{ T.areas[L] }}</h2>{% include areas.html %}</div></section>
 <section class="band"><div class="wrap"><h2>{{ T.projects[L] }}</h2>{% for p in site.data.projects %}{% include project.html p=p %}{% endfor %}</div></section>
+<section class="band"><div class="wrap"><h2>{{ T.facilities_h[L] }}</h2><div class="grid">{% for f in site.data.facilities %}<div class="card"><h3>{{ f.name[L] }}</h3><p>{{ f.text[L] }}</p></div>{% endfor %}</div></div></section>
+{% if site.data.partners.size > 0 %}<section class="band"><div class="wrap"><h2>{{ T.partners_h[L] }}</h2><div class="grid">{% for f in site.data.partners %}<div class="card"><h3>{% if f.url %}<a href="{{ f.url }}">{{ f.name[L] }}</a>{% else %}{{ f.name[L] }}{% endif %}</h3><p>{{ f.text[L] }}</p></div>{% endfor %}</div></div></section>{% endif %}

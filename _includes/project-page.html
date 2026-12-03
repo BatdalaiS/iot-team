@@ -1,0 +1,12 @@
+{%- assign T = site.data.i18n -%}{%- assign L = page.lang -%}{%- if L == 'en' %}{% assign base = '/en/' %}{% else %}{% assign base = '/' %}{% endif -%}
+{%- assign proj = site.data.projects | where: 'page', page.project | first -%}
+<section class="band"><div class="wrap prose">
+<p><a href="{{ base | append: 'research/' | relative_url }}">← {{ T.nav.research[L] }}</a></p>
+<h1>{{ proj.name[L] }}</h1><div class="st">{{ proj.status[L] }}</div>
+{% if proj.image %}<img src="{{ proj.image | relative_url }}" alt="{{ proj.name[L] }}" loading="lazy">{% endif %}
+<p>{{ proj.text[L] }}</p>{% for t in proj.tags %}<span class="tag">{{ t }}</span>{% endfor %}
+{% if proj.funding %}<h2>{{ T.proj_funding[L] }}</h2><p>{{ proj.funding[L] }}</p>{% endif %}
+<h2>{{ T.proj_members[L] }}</h2><p>{% for id in proj.members %}{% assign m = site.data.team | where: 'id', id | first %}<a href="{{ base | append: 'team/' | append: id | append: '/' | relative_url }}">{{ m.name[L] }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
+{%- capture hits %}{% for x in site.data.publications %}{% for k in proj.match %}{% if x.title contains k %}{% include pub.html p=x %}{% break %}{% endif %}{% endfor %}{% endfor %}{% endcapture %}
+{% if hits != '' %}<h2>{{ T.proj_pubs[L] }}</h2><ul class="pubs">{{ hits }}</ul>{% endif %}
+</div></section>

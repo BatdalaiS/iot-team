@@ -1,0 +1,8 @@
+---
+layout: null
+sitemap: false
+---
+User-agent: *
+Disallow: {{ '/admin/' | relative_url }}
+Disallow: {{ '/en/admin/' | relative_url }}
+Sitemap: {{ '/sitemap.xml' | absolute_url }}

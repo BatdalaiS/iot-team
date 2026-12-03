@@ -5,3 +5,4 @@ exclude: [README.md]
 collections:
   news:
     output: false   # мэдээ бүр _news/ доторх нэг файл; админ (Pages CMS) эндээс засна
+plugins: [jekyll-sitemap]   # sitemap.xml-ийг автоматаар үүсгэнэ (GitHub Pages дэмждэг)

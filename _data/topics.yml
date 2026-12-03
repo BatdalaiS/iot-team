@@ -1,0 +1,19 @@
+# "Бидэнтэй нэгдэх" хуудсан дээрх нээлттэй судалгааны сэдвүүд. level: bsc | msc | phd (хэд хэдийг бичиж болно)
+- title: {mn: "LoRaWAN мэдрэгч зангилааны бага чадлын горим", en: "Low-power modes for LoRaWAN sensor nodes"}
+  level: [bsc, msc]
+  text: {mn: "RAK3172 дээр унтах горим, дамжуулалтын давтамж, батарейн хугацааг хэмжих, оновчлох.", en: "Measure and optimise sleep modes, reporting rate and battery life on the RAK3172."}
+- title: {mn: "LoRa mesh чиглүүлэлтийн симуляц", en: "Simulating LoRa mesh routing"}
+  level: [msc, phd]
+  text: {mn: "OMNeT++/FLoRa эсвэл NS-3 дээр ETX-д суурилсан чиглүүлэлт, энерги хураалтыг харгалзсан зам сонголт.", en: "ETX-based routing and energy-harvesting-aware path selection in OMNeT++/FLoRa or NS-3."}
+- title: {mn: "Чичиргээний энерги хураагчийн загвар ба туршилт", en: "Designing and testing vibration energy harvesters"}
+  level: [msc, phd]
+  text: {mn: "COMSOL FEM загварчлал, пьезоэлектрик консолын прототип, төмөр зам дээрх хэмжилт.", en: "COMSOL FEM modelling, piezoelectric cantilever prototypes and railway measurements."}
+- title: {mn: "Мэдрэгчийн өгөгдөлд аномали илрүүлэх ML", en: "ML anomaly detection on sensor data"}
+  level: [bsc, msc]
+  text: {mn: "Түймрийн мэдрэгчийн цаг хугацааны цуваанд эрт анхааруулга өгөх загвар.", en: "Early-warning models on time series from wildfire sensor nodes."}
+- title: {mn: "FSO холбоо ба OAM shift keying", en: "FSO links and OAM shift keying"}
+  level: [msc, phd]
+  text: {mn: "Агаар мандлын турбулентийн нөлөө, декодчлолын арга, симуляц.", en: "Atmospheric turbulence effects, decoding methods and simulation."}
+- title: {mn: "IoT хяналтын самбар (ThingsBoard)", en: "IoT dashboards with ThingsBoard"}
+  level: [bsc]
+  text: {mn: "ChirpStack-ThingsBoard интеграц, cold chain хяналтын самбар.", en: "ChirpStack to ThingsBoard integration and a cold-chain dashboard."}
