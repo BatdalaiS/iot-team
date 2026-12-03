@@ -58,6 +58,7 @@ award: {mn: Шагнал, en: Award}
 join_lead: {mn: "Бид IoT, LoRaWAN, энерги хураалт, оптик холбооны чиглэлээр бакалавр, магистр, докторын судалгаа хийх оюутнуудыг урьж байна. Багтай хамт хээрийн туршилт хийж, бодит төхөөрөмж дээр ажиллаж, олон улсын хуралд илтгэл тавих боломжтой.", en: "We welcome bachelor, master and Ph.D students in IoT, LoRaWAN, energy harvesting and optical communication. You will work on real hardware, join field trials and present at international conferences."}
 topics_h: {mn: Нээлттэй сэдвүүд, en: Open topics}
 how_h: {mn: Хэрхэн хандах вэ, en: How to apply}
-how_t: {mn: "Сонирхсон сэдэв, товч танилцуулга (CV), дүнгийн хуудсаа batdalai@must.edu.mn хаягаар илгээнэ үү. Өөрийн санаатай сэдвээр ч хандаж болно.", en: "Email batdalai@must.edu.mn with the topic you are interested in, a short CV and your transcript. Your own topic ideas are welcome too."}
+how_t: {mn: "Сонирхсон сэдэв, товч танилцуулга (CV), дүнгийн хуудсаа batdalai@must.edu.mn хаягаар илгээнэ үү.", en: "Email batdalai@must.edu.mn with the topic you are interested in, a short CV and your transcript."}
 join_more: {mn: "Нээлттэй сэдвүүдийг үзэх", en: "See open topics"}
 levels: {bsc: {mn: Бакалавр, en: BSc}, msc: {mn: Магистр, en: MSc}, phd: {mn: Доктор, en: PhD}}
+own_topic: {mn: "Өөрийн сонгосон сэдвээр ч хандаж болно.", en: "You are also welcome to contact us with a topic of your own."}
