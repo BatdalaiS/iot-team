@@ -1,0 +1,38 @@
+# Pages CMS (https://app.pagescms.org) админ хэсгийн тохиргоо
+media:
+  input: assets/img/news
+  output: /assets/img/news
+content:
+  - name: news
+    label: Мэдээ
+    type: collection
+    path: _news
+    filename: "{year}-{month}-{day}-{fields.title_en}.md"
+    view:
+      fields: [title, date]
+      primary: title
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Гарчиг (монгол)
+        type: string
+        required: true
+      - name: title_en
+        label: Title (English)
+        type: string
+        required: true
+      - name: date
+        label: Огноо
+        type: date
+        required: true
+      - name: image
+        label: Зураг (заавал биш)
+        type: image
+      - name: body
+        label: Агуулга (монгол)
+        type: rich-text
+      - name: body_en
+        label: Content (English)
+        type: rich-text

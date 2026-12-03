@@ -7,6 +7,6 @@
 <section class="band"><div class="wrap"><h2>{{ T.areas[L] }}</h2>{% include areas.html %}</div></section>
 <section class="band"><div class="wrap"><h2>{{ T.projects[L] }}</h2>{% for p in site.data.projects limit:3 %}{% include project.html p=p %}{% endfor %}<a class="more" href="{{ base | append: 'research/' | relative_url }}">{{ T.nav.research[L] }} →</a></div></section>
 <section class="band" style="background:var(--blue2)"><div class="wrap split">
-  <div><h2>{{ T.latest[L] }}</h2>{% for n in site.data.news limit:2 %}{% include news-item.html n=n %}{% endfor %}<a class="more" href="{{ base | append: 'news/' | relative_url }}">{{ T.all_news[L] }} →</a></div>
+  <div><h2>{{ T.latest[L] }}</h2>{% assign news = site.news | sort: "date" | reverse %}{% for n in news limit:2 %}{% include news-item.html n=n %}{% endfor %}<a class="more" href="{{ base | append: 'news/' | relative_url }}">{{ T.all_news[L] }} →</a></div>
   <div><h2>{{ T.recent[L] }}</h2><ul class="pubs">{% for p in site.data.publications limit:4 %}{% include pub.html p=p %}{% endfor %}</ul><a class="more" href="{{ base | append: 'publications/' | relative_url }}">{{ T.all_pubs[L] }} →</a></div>
 </div></section>

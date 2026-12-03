@@ -5,6 +5,7 @@ nav:
   publications: {mn: Бүтээл, en: Publications}
   news: {mn: Мэдээ, en: News}
   contact: {mn: Холбоо барих, en: Contact}
+  admin: {mn: Админ, en: Admin}
 brand: {mn: "MonIoTR · IoT судалгааны баг", en: "MonIoTR · IoT Research Team"}
 tagline: {mn: Connected Research Lab, en: Connected Research Lab}
 unit: {mn: "Мэдээлэл, Холбооны Технологийн Сургууль · ШУТИС", en: "School of Information and Communication Technology · MUST"}

@@ -2,3 +2,6 @@ title: MonIoTR
 url: https://batdalais.github.io
 baseurl: /iot-team   # sict.edu.mn дэд домэйн холбоход "" болгоно
 exclude: [README.md]
+collections:
+  news:
+    output: false   # мэдээ бүр _news/ доторх нэг файл; админ (Pages CMS) эндээс засна

@@ -1,1 +1,2 @@
-<div class="news"><time>{{ include.n.date }}</time><div><h3>{{ include.n.title[page.lang] }}</h3><p>{{ include.n.text[page.lang] }}</p></div></div>
+{%- assign n = include.n -%}{%- assign en = false -%}{%- if page.lang == 'en' and n.title_en -%}{%- assign en = true -%}{%- endif -%}
+<div class="news"><time datetime="{{ n.date | date: '%Y-%m-%d' }}">{{ n.date | date: '%Y.%m' }}</time><div><h3>{% if en %}{{ n.title_en }}{% else %}{{ n.title }}{% endif %}</h3>{% if n.image %}<img class="news-img" src="{{ n.image | relative_url }}" alt="" loading="lazy">{% endif %}<div class="news-body">{% if en and n.body_en %}{{ n.body_en | markdownify }}{% else %}{{ n.content | markdownify }}{% endif %}</div></div></div>

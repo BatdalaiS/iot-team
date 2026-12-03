@@ -3,6 +3,7 @@
 <!doctype html>
 <html lang="{{ L }}">
 <head>
+{% if page.key == 'admin' %}<meta name="robots" content="noindex">{% endif %}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{% if page.key != 'home' %}{{ T.nav[page.key][L] }} · {% endif %}{{ T.brand[L] }}</title>
@@ -21,7 +22,7 @@
   <a class="lang" href="{{ other | relative_url }}" hreflang="{% if L == 'en' %}mn{% else %}en{% endif %}">{% if L == 'en' %}MN{% else %}EN{% endif %}</a>
 </div></header>
 <main>{{ content }}</main>
-<footer class="band"><div class="wrap"><span>© {{ site.time | date: '%Y' }} {{ T.footer[L] }}</span><a href="mailto:batdalai@must.edu.mn">batdalai@must.edu.mn</a></div></footer>
+<footer class="band"><div class="wrap"><span>© {{ site.time | date: '%Y' }} {{ T.footer[L] }}</span><span><a href="mailto:batdalai@must.edu.mn">batdalai@must.edu.mn</a> · <a class="admin" href="{{ home | append: 'admin/' | relative_url }}">{{ T.nav.admin[L] }}</a></span></div></footer>
 <script>
 {
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;

@@ -1,1 +1,1 @@
-<section class="band"><div class="wrap"><h2>{{ site.data.i18n.news[page.lang] }}</h2>{% for n in site.data.news %}{% include news-item.html n=n %}{% endfor %}</div></section>
+<section class="band"><div class="wrap"><h2>{{ site.data.i18n.nav.news[page.lang] }}</h2>{% assign news = site.news | sort: "date" | reverse %}{% for n in news %}{% include news-item.html n=n %}{% endfor %}</div></section>

@@ -8,7 +8,7 @@
 
 | Юу | Файл |
 |---|---|
-| Мэдээ нэмэх | `_data/news.yml` (шинэ мэдээг жагсаалтын эхэнд) |
+| Мэдээ нэмэх | **Админ хэсэг** (сайтын доод хэсэгт "Админ" холбоос → [Pages CMS](https://app.pagescms.org)), эсвэл `_news/` хавтсанд нэг мэдээ = нэг `.md` файл |
 | Бүтээл нэмэх | `_data/publications.yml` (`type`: journal, intl, local, book; `members`: гишүүдийн id) |
 | Гишүүний мэдээлэл | `_data/team.yml`, зураг `assets/img/` |
 | Судалгааны чиглэл | `_data/areas.yml` |
@@ -18,13 +18,24 @@
 
 Бичвэр бүр `mn:` болон `en:` хоёр хувилбартай. Нэгийг нь засвал нөгөөг нь бас засна уу.
 
-Жишээ мэдээ:
+Жишээ мэдээ (`_news/2027-03-01-new-project.md`):
 
-```yaml
-- date: "2027.03"
-  title: {mn: Гарчиг, en: Title}
-  text: {mn: "Товч агуулга.", en: "Short summary."}
+```markdown
+---
+title: "Гарчиг"
+title_en: "Title"
+date: 2027-03-01
+image: /assets/img/news/photo.jpg   # заавал биш
+body_en: "Short English text."
+---
+Монгол агуулга.
 ```
+
+## Админ хэсэг (Pages CMS)
+
+1. https://app.pagescms.org руу GitHub бүртгэлээр нэвтэрнэ.
+2. `iot-team` repo-г сонгоно. Тохиргоо нь `.pages.yml` файлд.
+3. Бусад гишүүнд засах эрх өгөх: GitHub дээр repo → Settings → Collaborators → гишүүний GitHub бүртгэлийг нэмнэ.
 
 ## Домэйн
 
