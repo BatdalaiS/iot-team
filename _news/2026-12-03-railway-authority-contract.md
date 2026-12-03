@@ -19,7 +19,7 @@ body_en: >-
   spectra of loaded and empty trains, build a wider-bandwidth FEM model with
   coupled electromechanical simulation, evaluate multi-axis harvesting and
   adaptive frequency tuning, and deliver a power budget and design specification
-  for self-powered IoT monitoring nodes. The work runs for 28 days from signing.
+  for self-powered IoT monitoring nodes. The work runs for 56 days from signing.
 ---
 MonIoTR баг Төмөр замын газартай "Ачааны галт тэрэг замд аялах явцад үүсэх чичиргээний зонхилох давтамжийг тодорхойлж, галт тэрэгний хөдөлгөөний аюулгүй байдлын бичил мэдрэгч системүүдийг тэжээх боломжийн туршилт, төсөл боловсруулах" судалгааны ажлын гэрээ байгууллаа.
 
