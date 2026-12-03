@@ -42,6 +42,12 @@ In wind, the burned area grows with the square of time. Under typical spring con
 - 23 of 26 software tasks are complete and covered by automated tests: the fire signal algorithm, Incident Engine, SMS alerts, dashboard and spread forecast.
 - Bench testing and power measurement of the RAK3172-T firmware are under way.
 
+### First field test (PoC), 27 Nov 2026
+
+On 27 November 2026 the team ran the first field test of the system on snow-covered steppe in Khan-Uul District. A sensor node sent its readings over LoRa to a gateway mounted on a vehicle, and the data reached the monitoring dashboard in real time. The whole chain (node, LoRaWAN network, server and dashboard) worked in winter conditions, so the prototype will now be scaled up.
+
+<div class="gallery"><figure class=""><img src="{{ '/assets/img/news/2026-11-27-poc-node.jpg' | relative_url }}" alt="Sensor node on snow-covered steppe" loading="lazy"><figcaption>Sensor node on snow-covered steppe</figcaption></figure><figure class=""><img src="{{ '/assets/img/news/2026-11-27-poc-gateway.jpg' | relative_url }}" alt="LoRa gateway mounted on a field vehicle" loading="lazy"><figcaption>LoRa gateway mounted on a field vehicle</figcaption></figure><figure class="wide"><img src="{{ '/assets/img/news/2026-11-27-poc-dashboard.jpg' | relative_url }}" alt="Dashboard: 24 hours of temperature, humidity, gas resistance and pressure" loading="lazy"><figcaption>Dashboard: 24 hours of temperature, humidity, gas resistance and pressure</figcaption></figure></div>
+
 ### Next steps (2027–2029)
 
 - A pilot network of 50–100 nodes and 1–3 gateways over 50–100 km² in one soum of an eastern aimag (Dornod, Sükhbaatar or Khentii).

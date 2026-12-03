@@ -30,6 +30,9 @@ content:
       - name: image
         label: Зураг (заавал биш)
         type: image
+      - name: link
+        label: Холбоос (заавал биш, жишээ нь /research/wildfire/)
+        type: string
       - name: body
         label: Агуулга (монгол)
         type: rich-text
