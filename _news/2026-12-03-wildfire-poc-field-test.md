@@ -16,12 +16,12 @@ body_en: >-
   monitoring dashboard in real time. Four nodes now report to the dashboard.
 
 
-  The test showed that the whole chain (sensor node, LoRaWAN network, server
-  and dashboard) works in winter conditions. The team will now extend the
+  The test showed that the whole chain (sensor node, LoRaWAN network, server and
+  dashboard) works in winter conditions. The team will planning now extend the
   prototype towards a larger pilot in the eastern aimags.
 ---
 2026 оны 11-р сарын 27-нд MonIoTR баг хээрийн түймрийг эрт илрүүлэх LoRaWAN системийнхээ анхны туршилтыг (proof of concept, PoC) Улаанбаатар хотын захад, Хан-Уул дүүргийн цастай тал хээрт хийлээ.
 
 Хамгаалалтын хайрцагтай мэдрэгч зангилаа температур, чийгшил, хийн эсэргүүцэл, агаарын даралтыг хэмжиж, машин дээр суурилуулсан LoRa гарц руу дамжуулав. Өгөгдөл сервер рүү хүрч, хяналтын самбар дээр бодит цагаар харагдсан. Одоогоор 4 зангилаа хяналтын самбарт мэдээлэл илгээж байна.
 
-Туршилт нь мэдрэгч зангилаа, LoRaWAN сүлжээ, сервер, хяналтын самбар бүхий бүх хэлхээ өвлийн хүйтэн нөхцөлд ажиллаж байгааг харууллаа. Цаашид энэ прототипийг өргөжүүлж, зүүн бүсийн аймагт хийх томоохон туршилт руу шилжинэ.
+Туршилт нь мэдрэгч зангилаа, LoRaWAN сүлжээ, сервер, хяналтын самбар бүхий бүх хэлхээ өвлийн хүйтэн нөхцөлд ажиллаж байгааг харууллаа. Цаашид энэ прототипийг өргөжүүлж, зүүн бүсийн аймагт хийх томоохон туршилт хийхээр төлөвлөж байна.
