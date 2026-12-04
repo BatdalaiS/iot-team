@@ -149,4 +149,4 @@ header nav a{flex:none}
 .gallery figure.wide img{max-height:none;object-fit:contain;background:#fff}
 .gallery figcaption{font-size:14px;color:var(--mute);margin-top:4px}
 @media(max-width:600px){.gallery{grid-template-columns:minmax(0,1fr)}}
-.eq-img{display:block;width:calc(100% + 44px);margin:-22px -22px 14px;aspect-ratio:16/10;object-fit:cover;border-radius:14px 14px 0 0}
+.eq-img{display:block;width:calc(100% + 44px);margin:-22px -22px 14px;aspect-ratio:16/10;object-fit:contain;padding:12px;background:#fff;border-radius:14px 14px 0 0}
