@@ -16,7 +16,7 @@
 | ORCID, Google Scholar, ResearchGate | `_data/team.yml` (`orcid`, `scholar`, `researchgate`) |
 | Оюутан, төгсөгч | `_data/students.yml` |
 | "Бидэнтэй нэгдэх" сэдвүүд | `_data/topics.yml` |
-| Тоног төхөөрөмж (/equipment/ хуудас) | **Админ хэсэг** → "Тоног төхөөрөмж", эсвэл `_data/facilities.yml` (`image` заавал биш) |
+| Тоног төхөөрөмж (/equipment/ хуудас) | **Админ хэсэг** → "Тоног төхөөрөмж", эсвэл `_data/facilities.yml` (`count` тоо ширхэг, `image` заавал биш) |
 | Түнш байгууллага | `_data/partners.yml` |
 | Төслийн гишүүд, холбогдох бүтээл | `_data/projects.yml` (`members`, `match` түлхүүр үг; `funding`, `image` заавал биш) |
 | Төсөл | `_data/projects.yml` |

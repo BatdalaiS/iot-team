@@ -27,6 +27,9 @@ content:
         label: Огноо
         type: date
         required: true
+      - name: count
+        label: Тоо ширхэг
+        type: number
       - name: image
         label: Зураг (заавал биш)
         type: image
@@ -57,6 +60,9 @@ content:
         fields:
           - {name: mn, label: Монгол, type: text}
           - {name: en, label: English, type: text}
+      - name: count
+        label: Тоо ширхэг
+        type: number
       - name: image
         label: Зураг (заавал биш)
         type: image
