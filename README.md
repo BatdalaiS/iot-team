@@ -10,7 +10,7 @@
 |---|---|
 | Мэдээ нэмэх | **Админ хэсэг** (сайтын доод хэсэгт "Админ" холбоос → [Pages CMS](https://app.pagescms.org)), эсвэл `_news/` хавтсанд нэг мэдээ = нэг `.md` файл |
 | Бүтээл нэмэх | `_data/publications.yml` (`type`: journal, intl, local, book; `members`: гишүүдийн id) |
-| Гишүүний мэдээлэл | `_data/team.yml`, зураг `assets/img/` |
+| Гишүүний мэдээлэл | Админ → **Багийн гишүүд** (эсвэл `_data/team.yml`), зураг `assets/img/team/` |
 | Судалгааны чиглэл | `_data/areas.yml` |
 | Бүтээлийн DOI/PDF/код/шагнал | `_data/publications.yml` (`doi`, `pdf`, `code`, `award` талбар) |
 | ORCID, Google Scholar, ResearchGate | `_data/team.yml` (`orcid`, `scholar`, `researchgate`) |
