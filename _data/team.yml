@@ -24,7 +24,9 @@
     mn: "2020 онд Токушимагийн их сургуульд систем инновацийн инженерчлэлээр доктор хамгаалсан. 2011 оноос ШУТИС-МХТС-д ажиллаж байна. Чөлөөт орон зайн оптик холбоо, OAM shift keying, оптик долгион хөтлөгч хэлхээг судалдаг."
     en: "Ph.D in system innovation engineering, Tokushima University (2020). At MUST School of ICT since 2011. Works on free-space optical links, OAM shift keying and optical waveguide circuits."
   tags: [FSO, OAM-SK, DWDM]
+  email: a_munkhbayar@must.edu.mn
 - id: erdenechimeg
+  orcid: "0000-0002-2898-0958"
   name: {mn: Г.Эрдэнэчимэг, en: Erdenechimeg Gansukh}
   degree: MSc
   initials: ГЭ
