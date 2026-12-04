@@ -6,8 +6,10 @@
   initials: СБ
   photo: /assets/img/team/batdalai.jpg
   role:
-    mn: Багийн ахлагч
-    en: Team lead
+    mn: Багийн ахлагч, МХТС-ийн Холбооны инженерчлэлийн тэнхимийн дэд профессор
+    en: >-
+      Team lead, Associate Professor of the Department of Communications
+      Engineering, SICT
   bio:
     mn: >-
       2019 онд Японы Токушимагийн их сургуульд оптик системийн инженерчлэлээр
@@ -71,7 +73,9 @@
   initials: АМ
   photo: /assets/img/team/munkhbayar.jpg
   role:
-    mn: Судлаач, МХТС-ийн ХИТ-ийн дэд профессор
+    mn: >-
+      Судлаач, МХТС-ийн  МХТС-ийн Холбооны инженерчлэлийн тэнхимийн дэд
+      профессор
     en: >-
       Researcher, Associate Professor of the Department of Communications
       Engineering, SICT
