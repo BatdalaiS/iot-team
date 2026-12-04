@@ -59,6 +59,7 @@
       simulation, evaluates multi-axis harvesting and adaptive frequency tuning,
       and delivers a design specification for powering train-safety IoT
       micro-sensor nodes.
+  image: /assets/img/projects/model-shape-at-140hz.png
   tags:
     - Piezoelectric
     - COMSOL
