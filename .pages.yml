@@ -195,3 +195,45 @@ content:
     type: file
     path: en/research/wildfire.md
     format: code
+  - name: areas
+    label: Судалгааны чиглэл
+    type: file
+    path: _data/areas.yml
+    list: true
+    fields:
+      - name: name
+        label: Чиглэлийн нэр
+        type: object
+        fields:
+          - {name: mn, label: Монгол, type: string, required: true}
+          - {name: en, label: English, type: string, required: true}
+      - name: text
+        label: Тайлбар
+        type: object
+        fields:
+          - {name: mn, label: Монгол, type: text}
+          - {name: en, label: English, type: text}
+  - name: topics
+    label: Оюутанд санал болгох сэдэв (Бидэнтэй нэгдэх)
+    type: file
+    path: _data/topics.yml
+    list: true
+    fields:
+      - name: title
+        label: Сэдвийн нэр
+        type: object
+        fields:
+          - {name: mn, label: Монгол, type: string, required: true}
+          - {name: en, label: English, type: string, required: true}
+      - name: level
+        label: Түвшин (bsc = бакалавр, msc = магистр, phd = доктор)
+        type: select
+        options:
+          values: [bsc, msc, phd]
+          multiple: true
+      - name: text
+        label: Тайлбар
+        type: object
+        fields:
+          - {name: mn, label: Монгол, type: text}
+          - {name: en, label: English, type: text}
