@@ -12,6 +12,7 @@
     en: >-
       Low-power LoRaWAN sensor nodes (RAK3172), a ChirpStack gateway mesh with
       4G/Starlink backhaul, and ML anomaly detection to flag fires early.
+  image: /assets/img/projects/2026-11-27-poc-dashboard.jpg
   tags:
     - LoRaWAN
     - STM32WL05
