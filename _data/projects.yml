@@ -45,7 +45,7 @@
   funding:
     mn: >-
       Төмөр замын газрын захиалгат судалгааны ажил, 2026 оны 12-р сард гэрээ
-      байгуулсан, хугацаа 28 хоног. Ачаатай ба ачаагүй ачааны галт тэрэгний
+      байгуулсан, хугацаа 56 хоног. Ачаатай ба ачаагүй ачааны галт тэрэгний
       чичиргээний зонхилох давтамжийг тодорхойлж, давтамжийн мужийг өргөсгөсөн
       хураагчийн FEM загвар, цахилгаан-механик хосолсон симуляц, олон тэнхлэгийн
       хураалт ба давтамжийн дасан зохицох тохируулгыг судалж, галт тэрэгний
@@ -53,7 +53,7 @@
       тодорхойлолт боловсруулна.
     en: >-
       Research commissioned by the Railway Authority of Mongolia; contract
-      signed December 2026, 28-day term. The work identifies the dominant
+      signed December 2026, 56-day term. The work identifies the dominant
       vibration frequencies of loaded and empty freight trains, builds a
       wider-bandwidth harvester FEM model with coupled electromechanical
       simulation, evaluates multi-axis harvesting and adaptive frequency tuning,
