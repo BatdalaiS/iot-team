@@ -27,6 +27,9 @@
 - name: {mn: "GW Instek GPS-3030D тэжээлийн блок", en: "GW Instek GPS-3030D power supply"}
   count: 1
   text: {mn: "30 В, 3 А тогтмол гүйдлийн лабораторийн тэжээлийн блок.", en: "30 V, 3 A laboratory DC power supply."}
+- name: {mn: "Arduino MKR WAN 1300", en: "Arduino MKR WAN 1300"}
+  count: 5
+  text: {mn: "LoRa/LoRaWAN модуль (Murata) суурилуулсан, бага чадлын микроконтроллерын хавтан.", en: "Low-power microcontroller board with a built-in Murata LoRa/LoRaWAN module."}
 - name: {mn: "Raspberry Pi 3 Model B", en: "Raspberry Pi 3 Model B"}
   count: 20
   text: {mn: "IoT гарц, захын тооцоолол, оюутны лабораторийн ажилд ашигладаг нэг хавтан компьютер.", en: "Single-board computers for IoT gateways, edge computing and student labs."}
@@ -36,3 +39,7 @@
 - name: {mn: "37-in-1 мэдрэгчийн иж бүрдэл", en: "37-in-1 sensor kit"}
   count: 10
   text: {mn: "Arduino-д зориулсан 37 төрлийн мэдрэгч, модультай сургалтын иж бүрдэл (Robocraze).", en: "Arduino-compatible kit of 37 sensor modules for teaching and prototyping (Robocraze)."}
+- name: {mn: "IoT платформ (програм хангамж)", en: "IoT platform (software)"}
+  text: {mn: "ChirpStack сүлжээний сервер, ThingsBoard хяналтын самбар, Cayenne LPP өгөгдлийн формат.", en: "ChirpStack network server, ThingsBoard dashboards and Cayenne LPP payloads."}
+- name: {mn: "Загварчлал ба симуляц (програм хангамж)", en: "Modelling and simulation (software)"}
+  text: {mn: "COMSOL Multiphysics (FEM), OMNeT++/FLoRa, NS-3 сүлжээний симуляц.", en: "COMSOL Multiphysics (FEM), OMNeT++/FLoRa and NS-3 network simulation."}
