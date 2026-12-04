@@ -57,4 +57,4 @@ jekyll serve
 
 ## Шинэ гишүүн эсвэл төсөл нэмэхэд
 
-Гишүүний профайл хуудас: `team/<id>.html` ба `en/team/<id>.html` (одоо байгаа файлыг хуулж `member:`, `permalink:`-ийг солино). Төслийн хуудас: `research/<нэр>.html` ба `en/research/<нэр>.html` (`project:` нь `projects.yml` доторх `page:`-тэй ижил).
+Гишүүн, төслийн профайл хуудас (MN, EN) `_plugins/auto_pages.rb`-ээр `team.yml`, `projects.yml`-аас автоматаар үүснэ. Шинэ төслийн хаяг англи нэрээс гарна (жишээ нь `research/new-smart-farm/`). Үүний тулд сайт GitHub Actions-ээр build хийгддэг (`.github/workflows/pages.yml`, Settings → Pages → Source: GitHub Actions).
