@@ -40,11 +40,12 @@
   degree: Ph.D
   initials: ПН
   photo: nyamsuren.jpg
-  role: {mn: "Судлаач, дэд профессор, МХТС-ийн тэнхимийн эрхлэгч", en: "Researcher, Associate Professor, Head of Department at SICT"}
+  role: {mn: "Судлаач, дэд профессор, МХТС-ийн Холбооны инженерчлэлийн тэнхимийн эрхлэгч", en: "Researcher, Associate Professor, Head of the Department of Communications Engineering, SICT"}
   bio:
     mn: "2003 онд ТИС-ийн ХМТС-ийг цахилгаан холбооны инженерээр төгсөж, 2004 онд магистрын зэрэг хамгаалсан. 2020 онд ШУТИС-д «Дээд боловсролын сургалтын байгууллагын гүйцэтгэлийн түлхүүр үзүүлэлтүүдийг тодорхойлох загвар» сэдвээр доктор (Ph.D) хамгаалсан. 2003 оноос багшилж байгаа, дэд профессор, мэдээлэл холбооны дамжуулах байгууламжийн төлөвлөлтийн мэргэшсэн инженер. Хот хоорондын дамжуулах байгууламж ба ачааллын судалгаа, үр дүнд суурилсан боловсрол, боловсролын технологи, стандартыг судалдаг. Монгол Улсын 2 стандарт, 2 сурах бичиг, нэг сэдэвт бүтээл, 50 гаруй өгүүллийн зохиогч, 11 магистрант удирдсан."
     en: "Graduated in telecommunications engineering from the School of ICT (then Technical University of Mongolia) in 2003 and received her M.Sc in 2004. Ph.D (MUST, 2020) on a model for defining key performance indicators of higher education institutions. Teaching since 2003; Associate Professor and certified engineer in telecommunication transmission network planning. Works on intercity transmission networks and traffic, outcome-based education, and educational technology and standards. Co-author of two Mongolian national standards, two textbooks and a monograph, with 50+ papers and 11 supervised master's students."
   tags: [Transmission networks, Traffic analysis, Education KPIs]
+  email: nyamsuren@must.edu.mn
 - id: buyankhishig
   orcid: "0000-0001-8648-5608"
   scholar: f_KWVgsAAAAJ
