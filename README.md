@@ -10,7 +10,7 @@
 |---|---|
 | Мэдээ нэмэх | **Админ хэсэг** (сайтын доод хэсэгт "Админ" холбоос → [Pages CMS](https://app.pagescms.org)), эсвэл `_news/` хавтсанд нэг мэдээ = нэг `.md` файл |
 | Бүтээл нэмэх | `_data/publications.yml` (`type`: journal, intl, local, book; `members`: гишүүдийн id) |
-| Гишүүний мэдээлэл | `_data/team.yml`, зураг `assets/img/` |
+| Гишүүний мэдээлэл | Админ → **Багийн гишүүд** (эсвэл `_data/team.yml`), зураг `assets/img/team/` |
 | Судалгааны чиглэл | `_data/areas.yml` |
 | Бүтээлийн DOI/PDF/код/шагнал | `_data/publications.yml` (`doi`, `pdf`, `code`, `award` талбар) |
 | ORCID, Google Scholar, ResearchGate | `_data/team.yml` (`orcid`, `scholar`, `researchgate`) |
@@ -19,7 +19,7 @@
 | Тоног төхөөрөмж (/equipment/ хуудас) | **Админ хэсэг** → "Тоног төхөөрөмж", эсвэл `_data/facilities.yml` (`count` тоо ширхэг, `image` заавал биш) |
 | Түнш байгууллага | `_data/partners.yml` |
 | Төслийн гишүүд, холбогдох бүтээл | `_data/projects.yml` (`members`, `match` түлхүүр үг; `funding`, `image` заавал биш) |
-| Төсөл | `_data/projects.yml` |
+| Төсөл | Админ → **Төслүүд** (эсвэл `_data/projects.yml`) |
 | Цэс, товч, ерөнхий бичвэр | `_data/i18n.yml` |
 | Түймрийн төслийн хуудас | `research/wildfire.md`, `en/research/wildfire.md` |
 
@@ -57,4 +57,4 @@ jekyll serve
 
 ## Шинэ гишүүн эсвэл төсөл нэмэхэд
 
-Гишүүний профайл хуудас: `team/<id>.html` ба `en/team/<id>.html` (одоо байгаа файлыг хуулж `member:`, `permalink:`-ийг солино). Төслийн хуудас: `research/<нэр>.html` ба `en/research/<нэр>.html` (`project:` нь `projects.yml` доторх `page:`-тэй ижил).
+Гишүүн, төслийн профайл хуудас (MN, EN) `_plugins/auto_pages.rb`-ээр `team.yml`, `projects.yml`-аас автоматаар үүснэ. Шинэ төслийн хаяг англи нэрээс гарна (жишээ нь `research/new-smart-farm/`). Үүний тулд сайт GitHub Actions-ээр build хийгддэг (`.github/workflows/pages.yml`, Settings → Pages → Source: GitHub Actions).

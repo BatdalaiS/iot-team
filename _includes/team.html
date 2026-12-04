@@ -2,8 +2,9 @@
 <section class="band"><div class="wrap"><h2>{{ T.team_h[L] }}</h2><div class="grid">
 {%- for m in site.data.team %}
 <div class="card person" id="{{ m.id }}">
-  {% if m.photo %}<img class="av" src="{{ '/assets/img/' | append: m.photo | relative_url }}" alt="{{ m.name[L] }}">{% else %}<div class="av" aria-hidden="true">{{ m.initials }}</div>{% endif %}
-  <div><h3 style="margin-bottom:2px"><a href="{{ base | append: 'team/' | append: m.id | append: '/' | relative_url }}">{{ m.name[L] }}, {{ m.degree }}</a></h3><div class="role">{{ m.role[L] }}</div>
+  {% if m.photo %}<img class="av" src="{{ m.photo | relative_url }}" alt="{{ m.name[L] }}">{% else %}<div class="av" aria-hidden="true">{{ m.initials }}</div>{% endif %}
+  <div>{%- assign pg = site.pages | where: 'member', m.id | where: 'lang', L | first -%}
+  <h3 style="margin-bottom:2px">{% if pg %}<a href="{{ pg.url | relative_url }}">{{ m.name[L] }}, {{ m.degree }}</a>{% else %}{{ m.name[L] }}, {{ m.degree }}{% endif %}</h3><div class="role">{{ m.role[L] }}</div>
   <p>{% if m.bio %}{{ m.bio[L] | truncatewords: 30 }}{% else %}{{ T.cv_wait[L] }}{% endif %}</p>
   {% for t in m.tags %}<span class="tag">{{ t }}</span>{% endfor %}
   {% if m.email %}<p><a href="mailto:{{ m.email }}">{{ m.email }}</a></p>{% endif %}
