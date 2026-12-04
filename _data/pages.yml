@@ -1,6 +1,7 @@
 - {key: home, path: ""}
 - {key: team, path: "team/"}
 - {key: research, path: "research/"}
+- {key: equipment, path: "equipment/"}
 - {key: publications, path: "publications/"}
 - {key: news, path: "news/"}
 - {key: join, path: "join/"}

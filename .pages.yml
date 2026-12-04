@@ -39,3 +39,24 @@ content:
       - name: body_en
         label: Content (English)
         type: rich-text
+  - name: facilities
+    label: Тоног төхөөрөмж
+    type: file
+    path: _data/facilities.yml
+    list: true
+    fields:
+      - name: name
+        label: Нэр
+        type: object
+        fields:
+          - {name: mn, label: Монгол, type: string, required: true}
+          - {name: en, label: English, type: string, required: true}
+      - name: text
+        label: Тайлбар
+        type: object
+        fields:
+          - {name: mn, label: Монгол, type: text}
+          - {name: en, label: English, type: text}
+      - name: image
+        label: Зураг (заавал биш)
+        type: image

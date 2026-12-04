@@ -2,6 +2,7 @@ nav:
   home: {mn: Нүүр, en: Home}
   team: {mn: Баг, en: Team}
   research: {mn: "Судалгаа, төсөл", en: Research}
+  equipment: {mn: Тоног төхөөрөмж, en: Equipment}
   publications: {mn: Бүтээл, en: Publications}
   news: {mn: Мэдээ, en: News}
   contact: {mn: Холбоо барих, en: Contact}
@@ -50,6 +51,7 @@ proj_members: {mn: Гишүүд, en: Team}
 proj_pubs: {mn: Холбогдох бүтээл, en: Related publications}
 proj_funding: {mn: Санхүүжилт, en: Funding}
 facilities_h: {mn: "Лаборатори, тоног төхөөрөмж", en: "Lab and equipment"}
+equipment_lead: {mn: "Бидний судалгаа, хээрийн туршилтад ашигладаг лаборатори, тоног төхөөрөмж, програм хангамж. Хамтарсан судалгаа, туршилтад ашиглах талаар холбогдоорой.", en: "The lab, hardware and software we use for research and field trials. Contact us about using them in joint research or pilots."}
 partners_h: {mn: Түнш байгууллагууд, en: Partners}
 students_h: {mn: "Оюутнууд, төгсөгчид", en: "Students and alumni"}
 now_at: {mn: "Одоо", en: "Now at"}

@@ -1,4 +1,5 @@
-# Лаборатори, тоног төхөөрөмж, програм хангамж. Шинэ мөр нэмэхэд доорх нэг блокийг хуулна.
+# Тоног төхөөрөмжийн хуудас (/equipment/). Админ хэсгээс (Pages CMS → "Тоног төхөөрөмж") эсвэл энд засна.
+# Шинэ мөр нэмэхэд доорх нэг блокийг хуулна. image: заавал биш (жишээ нь /assets/img/news/gateway.jpg).
 - name: {mn: "LoRaWAN төхөөрөмж ба гарц", en: "LoRaWAN devices and gateways"}
   text: {mn: "RAK3172, RAK4631 мэдрэгч зангилаа, ChirpStack сервер, 4G/Starlink холболттой гарцын mesh.", en: "RAK3172 and RAK4631 sensor nodes, ChirpStack network server, gateway mesh with 4G/Starlink backhaul."}
 - name: {mn: "IoT платформ", en: "IoT platform"}
