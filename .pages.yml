@@ -10,6 +10,12 @@ media:
     output: /assets/img/team
     categories: [image]
     rename: safe
+  - name: projects
+    label: Төслийн зураг
+    input: assets/img/projects
+    output: /assets/img/projects
+    categories: [image]
+    rename: safe
 content:
   - name: news
     label: Мэдээ
@@ -129,3 +135,63 @@ content:
       - name: researchgate
         label: ResearchGate профайлын нэр
         type: string
+  - name: projects
+    label: Төслүүд
+    type: file
+    path: _data/projects.yml
+    list: true
+    fields:
+      - name: name
+        label: Төслийн нэр
+        type: object
+        fields:
+          - {name: mn, label: Монгол, type: string, required: true}
+          - {name: en, label: English, type: string, required: true}
+      - name: status
+        label: Төлөв (жишээ нь Хэрэгжиж буй)
+        type: object
+        fields:
+          - {name: mn, label: Монгол, type: string}
+          - {name: en, label: English, type: string}
+      - name: text
+        label: Товч тайлбар
+        type: object
+        fields:
+          - {name: mn, label: Монгол, type: text}
+          - {name: en, label: English, type: text}
+      - name: funding
+        label: Санхүүжилт, захиалагч (заавал биш)
+        type: object
+        fields:
+          - {name: mn, label: Монгол, type: text}
+          - {name: en, label: English, type: text}
+      - name: image
+        label: Зураг (заавал биш)
+        type: image
+        options:
+          media: projects
+      - name: tags
+        label: Шошго
+        type: string
+        list: true
+      - name: members
+        label: Гишүүд (ID-аар, жишээ нь batdalai, munkhbayar, erdenechimeg, nyamsuren, buyankhishig)
+        type: string
+        list: true
+      - name: match
+        label: Холбогдох бүтээлийг олох түлхүүр үг (бүтээлийн гарчигт орсон байвал төслийн хуудсанд гарна)
+        type: string
+        list: true
+      - name: page
+        label: Төслийн хуудасны хаяг (байгаа төслийнхийг бүү өөрчил, шинэ төсөлд хоосон үлдээ)
+        type: string
+  - name: wildfire-mn
+    label: Түймрийн төслийн хуудас (MN)
+    type: file
+    path: research/wildfire.md
+    format: code
+  - name: wildfire-en
+    label: Wildfire project page (EN)
+    type: file
+    path: en/research/wildfire.md
+    format: code

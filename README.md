@@ -19,7 +19,7 @@
 | Тоног төхөөрөмж (/equipment/ хуудас) | **Админ хэсэг** → "Тоног төхөөрөмж", эсвэл `_data/facilities.yml` (`count` тоо ширхэг, `image` заавал биш) |
 | Түнш байгууллага | `_data/partners.yml` |
 | Төслийн гишүүд, холбогдох бүтээл | `_data/projects.yml` (`members`, `match` түлхүүр үг; `funding`, `image` заавал биш) |
-| Төсөл | `_data/projects.yml` |
+| Төсөл | Админ → **Төслүүд** (эсвэл `_data/projects.yml`) |
 | Цэс, товч, ерөнхий бичвэр | `_data/i18n.yml` |
 | Түймрийн төслийн хуудас | `research/wildfire.md`, `en/research/wildfire.md` |
 
