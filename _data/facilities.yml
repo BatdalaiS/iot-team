@@ -1,9 +1,45 @@
-# Лаборатори, тоног төхөөрөмж, програм хангамж. Шинэ мөр нэмэхэд доорх нэг блокийг хуулна.
-- name: {mn: "LoRaWAN төхөөрөмж ба гарц", en: "LoRaWAN devices and gateways"}
-  text: {mn: "RAK3172, RAK4631 мэдрэгч зангилаа, ChirpStack сервер, 4G/Starlink холболттой гарцын mesh.", en: "RAK3172 and RAK4631 sensor nodes, ChirpStack network server, gateway mesh with 4G/Starlink backhaul."}
-- name: {mn: "IoT платформ", en: "IoT platform"}
-  text: {mn: "ThingsBoard хяналтын самбар, Cayenne LPP өгөгдлийн формат.", en: "ThingsBoard dashboards and Cayenne LPP payloads."}
-- name: {mn: "Загварчлал ба симуляц", en: "Modelling and simulation"}
+# Тоног төхөөрөмжийн хуудас (/equipment/). Админ хэсгээс (Pages CMS → "Тоног төхөөрөмж") эсвэл энд засна.
+# Шинэ мөр нэмэхэд доорх нэг блокийг хуулна. count: тоо ширхэг, image: заавал биш (жишээ нь /assets/img/news/gateway.jpg).
+- name: {mn: "RAKwireless Cellular LoRaWAN IoT Starter Kit", en: "RAKwireless Cellular LoRaWAN IoT Starter Kit"}
+  count: 15
+  text: {mn: "WisBlock модульд суурилсан LoRaWAN ба LTE-M/NB-IoT мэдрэгч зангилааны хөгжүүлэлтийн иж бүрдэл.", en: "WisBlock-based development kit for LoRaWAN and LTE-M/NB-IoT sensor nodes."}
+- name: {mn: "RAK7249 WisGate Edge Max гарц", en: "RAK7249 WisGate Edge Max gateway"}
+  count: 2
+  text: {mn: "Гадна орчны, 16 сувагтай LoRaWAN гарц.", en: "Outdoor 16-channel LoRaWAN gateway."}
+- name: {mn: "RAK7289 WisGate Edge Pro гарц", en: "RAK7289 WisGate Edge Pro gateway"}
+  count: 1
+  text: {mn: "Гадна орчны, 8/16 сувагтай LoRaWAN гарц.", en: "Outdoor 8/16-channel LoRaWAN gateway."}
+- name: {mn: "Keysight U3813A IoT сургалтын иж бүрдэл", en: "Keysight U3813A IoT training kit"}
+  count: 1
+  text: {mn: "IoT системийн зураг төсөл, баталгаажуулалтын сургалтын иж бүрдэл, лабораторийн ажлын хуудастай.", en: "IoT system design and validation training kit with lab sheets."}
+- name: {mn: "Keysight Infiniium DSOV134A осциллограф", en: "Keysight Infiniium DSOV134A oscilloscope"}
+  count: 1
+  text: {mn: "13 ГГц зурвасын өргөнтэй, 4 сувагтай өндөр хурдны осциллограф.", en: "13 GHz, 4-channel high-speed oscilloscope."}
+- name: {mn: "Keysight DSOX1204G осциллограф", en: "Keysight DSOX1204G oscilloscope"}
+  count: 1
+  text: {mn: "4 сувагтай, дохионы генератор суурилуулсан InfiniiVision осциллограф.", en: "4-channel InfiniiVision oscilloscope with built-in waveform generator."}
+- name: {mn: "Keysight 34465A мультиметр", en: "Keysight 34465A multimeter"}
+  count: 1
+  text: {mn: "6½ оронтой Truevolt дижитал мультиметр.", en: "6½-digit Truevolt digital multimeter."}
+- name: {mn: "Tektronix AWG7000 дохионы генератор", en: "Tektronix AWG7000 waveform generator"}
+  count: 1
+  text: {mn: "Өндөр хурдны дурын хэлбэрийн дохионы генератор (AWG).", en: "High-speed arbitrary waveform generator."}
+- name: {mn: "GW Instek GPS-3030D тэжээлийн блок", en: "GW Instek GPS-3030D power supply"}
+  count: 1
+  text: {mn: "30 В, 3 А тогтмол гүйдлийн лабораторийн тэжээлийн блок.", en: "30 V, 3 A laboratory DC power supply."}
+- name: {mn: "Arduino MKR WAN 1300", en: "Arduino MKR WAN 1300"}
+  count: 5
+  text: {mn: "LoRa/LoRaWAN модуль (Murata) суурилуулсан, бага чадлын микроконтроллерын хавтан.", en: "Low-power microcontroller board with a built-in Murata LoRa/LoRaWAN module."}
+- name: {mn: "Raspberry Pi 3 Model B", en: "Raspberry Pi 3 Model B"}
+  count: 20
+  text: {mn: "IoT гарц, захын тооцоолол, оюутны лабораторийн ажилд ашигладаг нэг хавтан компьютер.", en: "Single-board computers for IoT gateways, edge computing and student labs."}
+- name: {mn: "Arduino Mega 2560", en: "Arduino Mega 2560"}
+  count: 15
+  text: {mn: "Мэдрэгч, хөдөлгүүр удирдах прототип хийхэд ашигладаг микроконтроллерын хавтан.", en: "Microcontroller boards for sensor and actuator prototyping."}
+- name: {mn: "37-in-1 мэдрэгчийн иж бүрдэл", en: "37-in-1 sensor kit"}
+  count: 10
+  text: {mn: "Arduino-д зориулсан 37 төрлийн мэдрэгч, модультай сургалтын иж бүрдэл (Robocraze).", en: "Arduino-compatible kit of 37 sensor modules for teaching and prototyping (Robocraze)."}
+- name: {mn: "IoT платформ (програм хангамж)", en: "IoT platform (software)"}
+  text: {mn: "ChirpStack сүлжээний сервер, ThingsBoard хяналтын самбар, Cayenne LPP өгөгдлийн формат.", en: "ChirpStack network server, ThingsBoard dashboards and Cayenne LPP payloads."}
+- name: {mn: "Загварчлал ба симуляц (програм хангамж)", en: "Modelling and simulation (software)"}
   text: {mn: "COMSOL Multiphysics (FEM), OMNeT++/FLoRa, NS-3 сүлжээний симуляц.", en: "COMSOL Multiphysics (FEM), OMNeT++/FLoRa and NS-3 network simulation."}
-- name: {mn: "Хээрийн хэмжилт", en: "Field measurement"}
-  text: {mn: "Ачааны вагон дээрх хурдатгал мэдрэгчийн хэмжилт, тал хээрийн туршилтын байршуулалт.", en: "Accelerometer measurements on freight wagons and pilot deployments on the steppe."}

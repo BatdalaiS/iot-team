@@ -1,0 +1,3 @@
+{%- assign T = site.data.i18n -%}{%- assign L = page.lang -%}
+<section class="band"><div class="wrap"><h2>{{ T.facilities_h[L] }}</h2><p style="font-size:18px;max-width:70ch">{{ T.equipment_lead[L] }}</p>
+<div class="grid">{% for f in site.data.facilities %}<div class="card">{% if f.image %}<img class="eq-img" src="{{ f.image | relative_url }}" alt="{{ f.name[L] | escape }}" loading="lazy">{% endif %}<h3>{{ f.name[L] }}</h3><p>{{ f.text[L] }}</p>{% if f.count %}<span class="tag">{{ f.count }} {{ T.pcs[L] }}</span>{% endif %}</div>{% endfor %}</div></div></section>
