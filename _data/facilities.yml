@@ -33,6 +33,6 @@
 - name: {mn: "Arduino Mega 2560", en: "Arduino Mega 2560"}
   count: 15
   text: {mn: "Мэдрэгч, хөдөлгүүр удирдах прототип хийхэд ашигладаг микроконтроллерын хавтан.", en: "Microcontroller boards for sensor and actuator prototyping."}
-- name: {mn: "Мэдрэгчийн иж бүрдэл", en: "Sensor kits"}
+- name: {mn: "37-in-1 мэдрэгчийн иж бүрдэл", en: "37-in-1 sensor kit"}
   count: 10
-  text: {mn: "Температур, чийгшил, хөдөлгөөн зэрэг төрөл бүрийн мэдрэгчтэй сургалтын иж бүрдэл.", en: "Assorted sensors (temperature, humidity, motion and more) for teaching and prototyping."}
+  text: {mn: "Arduino-д зориулсан 37 төрлийн мэдрэгч, модультай сургалтын иж бүрдэл (Robocraze).", en: "Arduino-compatible kit of 37 sensor modules for teaching and prototyping (Robocraze)."}
