@@ -55,8 +55,9 @@
   name: {mn: З.Буянхишиг, en: Buyankhishig Zundui}
   degree: Ph.D
   initials: ЗБ
-  role: {mn: "Судлаач, дэд профессор", en: "Researcher, Associate Professor"}
+  role: {mn: "Судлаач, ахлах багш", en: "Researcher, Senior Lecturer"}
   bio:
     mn: "1991 онд ТИС-ийг холбооны инженерээр төгссөн. 2003 онд «Монгол Улсын хөдөөгийн холбооны загвар ба хэрэгцээ» сэдвээр доктор (Ph.D) хамгаалж, 2005 онд дэд профессор цол хүртсэн. WDM/PON оптик сүлжээ, хөдөөгийн болон үүрэн холбоо, цахилгаан холбоо ба оптик холбооны үндэсний стандартыг боловсруулахад оролцсон. «Оптик нягтруулга», «Дохио дамжуулах онол», «Гэрлэн долгионы холбооны үндэс» сурах бичгийн зохиогч."
     en: "Graduated as a communications engineer in 1991. Ph.D (2003) on a model of rural telecommunication for Mongolia; Associate Professor since 2005. Works on WDM/PON optical access networks and rural and mobile networks, and co-authored the Mongolian national standards for telecommunications and optical communication. Author of textbooks on optical multiplexing, signal transmission theory and lightwave communication."
   tags: [WDM/PON, Optical networks, Rural telecom]
+  email: zbuya@must.edu.mn
