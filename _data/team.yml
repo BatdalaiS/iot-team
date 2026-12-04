@@ -6,8 +6,8 @@
   initials: СБ
   photo: /assets/img/team/batdalai.jpg
   role:
-    mn: Багийн ахлагч, дэд профессор
-    en: Team lead, Associate Professor
+    mn: Багийн ахлагч
+    en: Team lead
   bio:
     mn: >-
       2019 онд Японы Токушимагийн их сургуульд оптик системийн инженерчлэлээр
@@ -71,7 +71,7 @@
   initials: АМ
   photo: /assets/img/team/munkhbayar.jpg
   role:
-    mn: Судлаач, дэд профессор
+    mn: Судлаач, МХТС-ийн ХИТ-ийн дэд профессор
     en: Researcher, Associate Professor
   bio:
     mn: >-
