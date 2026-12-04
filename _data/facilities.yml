@@ -1,18 +1,24 @@
 # Тоног төхөөрөмжийн хуудас (/equipment/). Админ хэсгээс (Pages CMS → "Тоног төхөөрөмж") эсвэл энд засна.
 # Шинэ мөр нэмэхэд доорх нэг блокийг хуулна. count: тоо ширхэг, image: заавал биш (жишээ нь /assets/img/news/gateway.jpg).
+# shortcut: зарим зураг үйлдвэрлэгчийн сайтаас шууд холбогдсон (hotlink); тэд солибол алга болно, өөрсдийн зургаар солих нь дээр.
 - name: {mn: "RAKwireless Cellular LoRaWAN IoT Starter Kit", en: "RAKwireless Cellular LoRaWAN IoT Starter Kit"}
+  image: "https://store.rakwireless.com/cdn/shop/files/iot-development-kit-wisblock-iot-starter-kit_grande.webp?v=1781065497"
   count: 15
   text: {mn: "WisBlock модульд суурилсан LoRaWAN ба LTE-M/NB-IoT мэдрэгч зангилааны хөгжүүлэлтийн иж бүрдэл.", en: "WisBlock-based development kit for LoRaWAN and LTE-M/NB-IoT sensor nodes."}
 - name: {mn: "RAK7249 WisGate Edge Max гарц", en: "RAK7249 WisGate Edge Max gateway"}
+  image: "https://images.docs.rakwireless.com/wisgate/rak7249/quickstart/1.main/rak7249.png"
   count: 2
   text: {mn: "Гадна орчны, 16 сувагтай LoRaWAN гарц.", en: "Outdoor 16-channel LoRaWAN gateway."}
 - name: {mn: "RAK7289 WisGate Edge Pro гарц", en: "RAK7289 WisGate Edge Pro gateway"}
+  image: "https://store.rakwireless.com/cdn/shop/files/wisgate-edge-pro-os2-v2_860x_2x.progressive_7cf09692-102d-4d54-92e4-999ef2aedc16_grande.webp?v=1757584047"
   count: 1
   text: {mn: "Гадна орчны, 8/16 сувагтай LoRaWAN гарц.", en: "Outdoor 8/16-channel LoRaWAN gateway."}
 - name: {mn: "Keysight U3813A IoT сургалтын иж бүрдэл", en: "Keysight U3813A IoT training kit"}
+  image: "https://www.keysight.com/content/dam/keysight/en/img/migrated/scene7/products/gm/PROD-3060935-01.png"
   count: 1
   text: {mn: "IoT системийн зураг төсөл, баталгаажуулалтын сургалтын иж бүрдэл, лабораторийн ажлын хуудастай.", en: "IoT system design and validation training kit with lab sheets."}
 - name: {mn: "Keysight Infiniium DSOV134A осциллограф", en: "Keysight Infiniium DSOV134A oscilloscope"}
+  image: "https://keysight-h.assetsadobe.com/is/image/content/dam/keysight/en/img/migrated/scene7/products/1a/PROD-2520257-01.png"
   count: 1
   text: {mn: "13 ГГц зурвасын өргөнтэй, 4 сувагтай өндөр хурдны осциллограф.", en: "13 GHz, 4-channel high-speed oscilloscope."}
 - name: {mn: "Keysight DSOX1204G осциллограф", en: "Keysight DSOX1204G oscilloscope"}
@@ -28,15 +34,19 @@
   count: 1
   text: {mn: "30 В, 3 А тогтмол гүйдлийн лабораторийн тэжээлийн блок.", en: "30 V, 3 A laboratory DC power supply."}
 - name: {mn: "Arduino MKR WAN 1300", en: "Arduino MKR WAN 1300"}
+  image: "https://docs.arduino.cc/static/b2954a6a1158910a5ef4501e5381bed1/image.svg"
   count: 5
   text: {mn: "LoRa/LoRaWAN модуль (Murata) суурилуулсан, бага чадлын микроконтроллерын хавтан.", en: "Low-power microcontroller board with a built-in Murata LoRa/LoRaWAN module."}
 - name: {mn: "Raspberry Pi 3 Model B", en: "Raspberry Pi 3 Model B"}
+  image: "https://images.prismic.io/rpf-products/877fb653-7b43-4931-9cee-977a22571f65_3b+Angle+2+refresh.jpg?auto=compress%2Cformat&fit=max&w=600"
   count: 20
   text: {mn: "IoT гарц, захын тооцоолол, оюутны лабораторийн ажилд ашигладаг нэг хавтан компьютер.", en: "Single-board computers for IoT gateways, edge computing and student labs."}
 - name: {mn: "Arduino Mega 2560", en: "Arduino Mega 2560"}
+  image: "https://docs.arduino.cc/static/d4d8194d9896510fedb79edd3f7a6a8f/image.svg"
   count: 15
   text: {mn: "Мэдрэгч, хөдөлгүүр удирдах прототип хийхэд ашигладаг микроконтроллерын хавтан.", en: "Microcontroller boards for sensor and actuator prototyping."}
 - name: {mn: "37-in-1 мэдрэгчийн иж бүрдэл", en: "37-in-1 sensor kit"}
+  image: "https://robocraze.com/cdn/shop/files/new_products_24.png?v=1754390461&width=600"
   count: 10
   text: {mn: "Arduino-д зориулсан 37 төрлийн мэдрэгч, модультай сургалтын иж бүрдэл (Robocraze).", en: "Arduino-compatible kit of 37 sensor modules for teaching and prototyping (Robocraze)."}
 - name: {mn: "IoT платформ (програм хангамж)", en: "IoT platform (software)"}
