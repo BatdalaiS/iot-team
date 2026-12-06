@@ -47,14 +47,10 @@
       Recognition
   text:
     mn: >-
-      Гурван хэмжээст сканнерын цэгэн үүлэн өгөгдлийг боловсруулж, биетийн
-      гадаргуугийн ховил, ирмэг, товгор зэрэг геометрийн шинжийг ялган авах,
-      тэдгээрийн байрлал, хэлбэрт тулгуурлан хээ, дүрсийг таних арга
-      боловсруулна. Уг аргыг соёлын өвийн гадаргуугийн чимэглэлийг шинжлэх,
-      соёлын өвийг дижитал хэлбэрээр баримтжуулахад ашиглана.
+      3D цэгэн үүлэн өгөгдлөөс гадаргуугийн геометрийн шинжийг ялган авч, соёлын
+      өвийн эд өлгийн зүйлсийн чимэглэлийн хээг таних, дижитал хэлбэрээр
+      баримтжуулах арга
     en: >-
-      This research develops methods for processing point cloud data from 3D
-      scans, extracting surface features such as grooves, edges, and raised
-      areas, and recognizing patterns and shapes based on the positions and
-      forms of these features. The methods are used to analyze surface
-      decorations on cultural heritage objects and document them digitally.
+      This research develops methods to extract surface features from 3D point
+      clouds and use them to recognize and digitally document decorative
+      patterns on cultural heritage objects.
