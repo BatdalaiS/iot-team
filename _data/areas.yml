@@ -39,9 +39,7 @@
       Anomaly detection on sensor data, computer modelling, e-testing and online
       learning technology.
 - name:
-    mn: >-
-      Гурван хэмжээст (3D) цэгэн үүлэн өгөгдөл боловсруулах, геометрийн шинж
-      чанарыг ялган авах, хээ дүрс таних.
+    mn: 3D цэгэн үүлэн өгөгдөл боловсруулах, геометрийн шинж чанарыг ялган авах
     en: >-
       3D Point Cloud Processing, Geometric Feature,  ExtractionPattern
       Recognition
