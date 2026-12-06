@@ -30,16 +30,14 @@
   researchgate: https://www.researchgate.net/profile/Batdalai-Sukh?ev=hdr_xprf
 - id: nyamsuren
   name:
-    mn: П.Нямсүрэн
-    en: Nyamsuren Purevsuren
-  degree: Ph.D
+    mn: Дэд проф. П.Нямсүрэн
+    en: Associate Prof. Nyamsuren Purevsuren
+  degree: Ph.D,
   initials: ПН
   photo: /assets/img/team/nyamsuren.jpg
   role:
     mn: Судлаач, дэд профессор, МХТС-ийн Холбооны инженерчлэлийн тэнхимийн эрхлэгч
-    en: >-
-      Researcher, Associate Professor, Head of the Department of Communications
-      Engineering, SICT
+    en: Researcher, Head of the Department of Communications Engineering, SICT
   bio:
     mn: >-
       2003 онд ТИС-ийн ХМТС-ийг цахилгаан холбооны инженерээр төгсөж, 2004 онд
