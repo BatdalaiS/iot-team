@@ -8,12 +8,12 @@ image: /assets/img/news/2026-11-27-sict-grad-conference.jpg
 link: /research/freight-harvester/
 body_en: >-
   The School of Information and Communication Technology (SICT) held its joint
-  research conference for master’s and doctoral students for the fall semester
-  of the 2026–2027 academic year on November 27, 2026. Named in honor of
+  research conference for master’s and doctoral students on November 27, 2026,
+  during the fall semester of the 2026–2027 academic year. Named in honor of
   Professor G. Tsogbadrakh, Ph.D., the conference was held in two stages under
   the theme “Our Role in the Development of the Information and Communications
-  Sector.” The final session featured 13 presentations by master’s students and
-  five by doctoral students, all selected by their respective departments.
+  Sector.” The final session featured 13 master’s student presentations and five
+  doctoral student presentations, all selected by their respective departments.
 
 
   P. Bumduuren, a doctoral student on our research team, won **second place in
