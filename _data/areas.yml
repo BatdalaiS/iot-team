@@ -38,3 +38,23 @@
     en: >-
       Anomaly detection on sensor data, computer modelling, e-testing and online
       learning technology.
+- name:
+    mn: >-
+      Гурван хэмжээст (3D) цэгэн үүлэн өгөгдөл боловсруулах, геометрийн шинж
+      чанарыг ялган авах, хээ дүрс таних.
+    en: >-
+      3D Point Cloud Processing, Geometric Feature,  ExtractionPattern
+      Recognition
+  text:
+    mn: >-
+      Гурван хэмжээст сканнерын цэгэн үүлэн өгөгдлийг боловсруулж, биетийн
+      гадаргуугийн ховил, ирмэг, товгор зэрэг геометрийн шинжийг ялган авах,
+      тэдгээрийн байрлал, хэлбэрт тулгуурлан хээ, дүрсийг таних арга
+      боловсруулна. Уг аргыг соёлын өвийн гадаргуугийн чимэглэлийг шинжлэх,
+      соёлын өвийг дижитал хэлбэрээр баримтжуулахад ашиглана.
+    en: >-
+      This research develops methods for processing point cloud data from 3D
+      scans, extracting surface features such as grooves, edges, and raised
+      areas, and recognizing patterns and shapes based on the positions and
+      forms of these features. The methods are used to analyze surface
+      decorations on cultural heritage objects and document them digitally.
