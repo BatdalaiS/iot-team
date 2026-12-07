@@ -6,6 +6,11 @@ module AutoPages
     priority :high
 
     def generate(site)
+      # Гишүүн устгагдвал зөвхөн түүнд хамаарах бүтээлүүд сайтаас (жагсаалт, нүүр, BibTeX) хасагдана.
+      # Хамтын бүтээл аль нэг гишүүн нь үлдсэн бол харагдсаар байна.
+      ids = (site.data['team'] || []).map { |m| m['id'].to_s }
+      site.data['publications'] = (site.data['publications'] || []).select { |p| (Array(p['members']).map(&:to_s) & ids).any? }
+
       urls = site.pages.map(&:url)
       add = lambda do |url, data, include|
         [['mn', ''], ['en', '/en']].each do |lang, prefix|

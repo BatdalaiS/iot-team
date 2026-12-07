@@ -135,6 +135,52 @@ content:
       - name: researchgate
         label: ResearchGate профайлын нэр
         type: string
+  - name: publications
+    label: Бүтээлүүд (гишүүнтэй холбогдоно)
+    type: file
+    path: _data/publications.yml
+    list: true
+    fields:
+      - name: year
+        label: Он
+        type: number
+        required: true
+      - name: type
+        label: Төрөл (journal = сэтгүүл, intl = олон улсын хурал, local = дотоодын хурал, book = ном)
+        type: select
+        required: true
+        options:
+          values: [journal, intl, local, book]
+      - name: title
+        label: Гарчиг
+        type: string
+        required: true
+      - name: authors
+        label: Зохиогчид (жишээ нь S. Batdalai, P. Nyamsuren, and M. Ulzii-Orshikh)
+        type: string
+      - name: venue
+        label: Хэвлэгдсэн газар (сэтгүүл, хурал, он)
+        type: string
+      - name: members
+        label: Багийн гишүүд (ID-аар, жишээ нь batdalai, munkhbayar, erdenechimeg, nyamsuren, buyankhishig). Гишүүн устгагдвал бүтээл нь сайтаас хасагдана, хамтын бүтээл аль нэг гишүүн нь үлдсэн бол үлдэнэ
+        type: string
+        list: true
+        required: true
+      - name: doi
+        label: DOI (заавал биш, жишээ нь 10.1049/itr2.70231)
+        type: string
+      - name: pdf
+        label: PDF файл эсвэл холбоос (заавал биш)
+        type: string
+      - name: code
+        label: Кодын GitHub холбоос (заавал биш)
+        type: string
+      - name: award
+        label: Шагнал (заавал биш)
+        type: object
+        fields:
+          - {name: mn, label: Монгол, type: string}
+          - {name: en, label: English, type: string}
   - name: projects
     label: Төслүүд
     type: file
