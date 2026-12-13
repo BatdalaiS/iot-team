@@ -93,36 +93,6 @@
   email: a_munkhbayar@must.edu.mn
   orcid: 0000-0001-8195-5949
   scholar: ph3V64gAAAAJ
-- id: erdenechimeg
-  name:
-    mn: Г.Эрдэнэчимэг
-    en: Erdenechimeg Gansukh
-  degree: MSc
-  initials: ГЭ
-  photo: /assets/img/team/erdenechimeg.png
-  role:
-    mn: Судлаач, МХТС-ийн Холбооны инженерчлэлийн тэнхимийн ахлах багш
-    en: >-
-      Researcher, Senior Lecturer, Department of Communications Engineering,
-      SICT
-  bio:
-    mn: >-
-      ШУТИС-д 2002 оноос багшилж байна.Япон улсын Иватэ их сургуулийн докторант.
-      Онлайн сургалтын технологи, компьютерийн загварчлал,3D цэгэн үүл
-      боловсруулалт зэргийг судалдаг.
-    en: >-
-      She has been teaching at the Mongolian University of Science and
-      Technology (MUST) since 2002 and is currently a doctoral candidate at
-      Iwate University, Japan. Her research interests include online learning
-      technologies, computer modeling, and 3D point cloud processing.
-  tags:
-    - 3D point cloud processing
-    - Data processing
-    - E-learning
-  email: gerdenechimeg@must.edu.mn
-  orcid: 0000-0002-2898-0958
-  scholar: https://scholar.google.com/citations?hl=en&authuser=1&user=SBIyhz4AAAAJ
-  researchgate: https://www.researchgate.net/profile/Erdenechimeg-Gansukh
 - id: buyankhishig
   name:
     mn: Проф. З.Буянхишиг
@@ -159,3 +129,33 @@
   orcid: 0000-0001-8648-5608
   scholar: https://scholar.google.com/citations?hl=en&user=f_KWVgsAAAAJ
   researchgate: https://www.researchgate.net/profile/Zundui-Buyankhishig
+- id: erdenechimeg
+  name:
+    mn: Г.Эрдэнэчимэг
+    en: Erdenechimeg Gansukh
+  degree: MSc
+  initials: ГЭ
+  photo: /assets/img/team/erdenechimeg.png
+  role:
+    mn: Судлаач, МХТС-ийн Холбооны инженерчлэлийн тэнхимийн ахлах багш
+    en: >-
+      Researcher, Senior Lecturer, Department of Communications Engineering,
+      SICT
+  bio:
+    mn: >-
+      ШУТИС-д 2002 оноос багшилж байна.Япон улсын Иватэ их сургуулийн докторант.
+      Онлайн сургалтын технологи, компьютерийн загварчлал,3D цэгэн үүл
+      боловсруулалт зэргийг судалдаг.
+    en: >-
+      She has been teaching at the Mongolian University of Science and
+      Technology (MUST) since 2002 and is currently a doctoral candidate at
+      Iwate University, Japan. Her research interests include online learning
+      technologies, computer modeling, and 3D point cloud processing.
+  tags:
+    - 3D point cloud processing
+    - Data processing
+    - E-learning
+  email: gerdenechimeg@must.edu.mn
+  orcid: 0000-0002-2898-0958
+  scholar: https://scholar.google.com/citations?hl=en&authuser=1&user=SBIyhz4AAAAJ
+  researchgate: https://www.researchgate.net/profile/Erdenechimeg-Gansukh
